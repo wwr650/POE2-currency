@@ -46,7 +46,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add summary.json data/snapshots/ data/summary.json
+          git add summary.json
+          git add -f data/snapshots/ data/summary.json
 
           if git diff --cached --quiet; then
             echo "本次抓取没有产生变化，跳过提交。"
