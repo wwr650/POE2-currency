@@ -32,8 +32,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/AnnullOrb.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.49,
-        "sell_avg_yesterday": 0.3675,
+        "buy_avg_yesterday": 0.4890909090909091,
+        "sell_avg_yesterday": 0.35571428571428576,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 0.5,
@@ -47,8 +47,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.49,
-        "sell_avg_24h": 0.3675
+        "buy_avg_24h": 0.4890909090909091,
+        "sell_avg_24h": 0.35571428571428576
       },
       {
         "item_name": "卡兰德的魔镜",
@@ -56,8 +56,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyDuplicate.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 1999.5,
-        "sell_avg_yesterday": 1869.1666666666667,
+        "buy_avg_yesterday": 1999.4545454545455,
+        "sell_avg_yesterday": 1870.7272727272727,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 2000,
@@ -71,8 +71,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 1999.5,
-        "sell_avg_24h": 1869.1666666666667
+        "buy_avg_24h": 1999.4545454545455,
+        "sell_avg_24h": 1870.7272727272727
       },
       {
         "item_name": "增幅石",
@@ -81,7 +81,7 @@
         "buy_avg": 0,
         "sell_avg": 0,
         "buy_avg_yesterday": 6,
-        "sell_avg_yesterday": 0.03500000000000001,
+        "sell_avg_yesterday": 0.03545454545454547,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 6,
@@ -96,7 +96,7 @@
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
         "buy_avg_24h": 6,
-        "sell_avg_24h": 0.03500000000000001
+        "sell_avg_24h": 0.03545454545454547
       },
       {
         "item_name": "奥术师的铭刻",
@@ -104,7 +104,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyWeaponMagicQuality.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 31.212500000000002,
+        "buy_avg_yesterday": 30.413636363636364,
         "sell_avg_yesterday": 4,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -119,7 +119,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 31.212500000000002,
+        "buy_avg_24h": 30.413636363636364,
         "sell_avg_24h": 4
       },
       {
@@ -128,8 +128,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToMagic.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 412.5,
-        "sell_avg_yesterday": 135.2441666666667,
+        "buy_avg_yesterday": 411.8181818181818,
+        "sell_avg_yesterday": 135.72090909090912,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 410,
@@ -143,8 +143,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 412.5,
-        "sell_avg_24h": 135.2441666666667
+        "buy_avg_24h": 411.8181818181818,
+        "sell_avg_24h": 135.72090909090912
       },
       {
         "item_name": "完美富豪石",
@@ -152,7 +152,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeMagicToRare.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 12.916666666666666,
+        "buy_avg_yesterday": 6.042613636363637,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -167,7 +167,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 12.916666666666666,
+        "buy_avg_24h": 6.042613636363637,
         "sell_avg_24h": 0
       },
       {
@@ -176,8 +176,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToRare.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 3.4266666666666663,
-        "sell_avg_yesterday": 3.1149999999999998,
+        "buy_avg_yesterday": 3.4254545454545453,
+        "sell_avg_yesterday": 3.1072727272727274,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 3.5,
@@ -191,8 +191,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 3.4266666666666663,
-        "sell_avg_24h": 3.1149999999999998
+        "buy_avg_24h": 3.4254545454545453,
+        "sell_avg_24h": 3.1072727272727274
       },
       {
         "item_name": "完美工匠石",
@@ -200,7 +200,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyRerollSocketNumbers03.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 236.66666666666666,
+        "buy_avg_yesterday": 253.63636363636363,
         "sell_avg_yesterday": 301,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -215,7 +215,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 236.66666666666666,
+        "buy_avg_24h": 253.63636363636363,
         "sell_avg_24h": 301
       },
       {
@@ -224,8 +224,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyRerollRare.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 10.4,
-        "sell_avg_yesterday": 8.666666666666666,
+        "buy_avg_yesterday": 10.345454545454546,
+        "sell_avg_yesterday": 8.545454545454545,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 10,
@@ -239,8 +239,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 10.4,
-        "sell_avg_24h": 8.666666666666666
+        "buy_avg_24h": 10.345454545454546,
+        "sell_avg_24h": 8.545454545454545
       },
       {
         "item_name": "完美蜕变石",
@@ -249,7 +249,7 @@
         "buy_avg": 0,
         "sell_avg": 0,
         "buy_avg_yesterday": 38,
-        "sell_avg_yesterday": 1.9166666666666667,
+        "sell_avg_yesterday": 1.9090909090909092,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 38,
@@ -264,7 +264,7 @@
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
         "buy_avg_24h": 38,
-        "sell_avg_24h": 1.9166666666666667
+        "sell_avg_24h": 1.9090909090909092
       },
       {
         "item_name": "宝石匠的棱镜",
@@ -272,8 +272,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyGemQuality.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 57.344166666666666,
-        "sell_avg_yesterday": 20.083333333333332,
+        "buy_avg_yesterday": 60.904545454545456,
+        "sell_avg_yesterday": 20.545454545454547,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 30,
@@ -287,8 +287,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 57.344166666666666,
-        "sell_avg_24h": 20.083333333333332
+        "buy_avg_24h": 60.904545454545456,
+        "sell_avg_24h": 20.545454545454547
       },
       {
         "item_name": "富豪石",
@@ -296,7 +296,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeMagicToRare.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 2.5,
+        "buy_avg_yesterday": 2.4545454545454546,
         "sell_avg_yesterday": 2,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -311,7 +311,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 2.5,
+        "buy_avg_24h": 2.4545454545454546,
         "sell_avg_24h": 2
       },
       {
@@ -344,7 +344,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddEquipmentSocket.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 10.401666666666666,
+        "buy_avg_yesterday": 10.074545454545454,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -359,7 +359,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 10.401666666666666,
+        "buy_avg_24h": 10.074545454545454,
         "sell_avg_24h": 0
       },
       {
@@ -368,7 +368,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyArmourQuality.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 9.805833333333334,
+        "buy_avg_yesterday": 10.201818181818181,
         "sell_avg_yesterday": 4.666666666666667,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -383,7 +383,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 9.805833333333334,
+        "buy_avg_24h": 10.201818181818181,
         "sell_avg_24h": 4.666666666666667
       },
       {
@@ -392,8 +392,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToUnique.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 34.583333333333336,
-        "sell_avg_yesterday": 11.583333333333334,
+        "buy_avg_yesterday": 34.31818181818182,
+        "sell_avg_yesterday": 11.272727272727273,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 30,
@@ -407,8 +407,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 34.583333333333336,
-        "sell_avg_24h": 11.583333333333334
+        "buy_avg_24h": 34.31818181818182,
+        "sell_avg_24h": 11.272727272727273
       },
       {
         "item_name": "混沌石",
@@ -416,8 +416,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyRerollRare.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 268.1666666666667,
-        "sell_avg_yesterday": 127.64083333333333,
+        "buy_avg_yesterday": 265.45454545454544,
+        "sell_avg_yesterday": 129.15363636363637,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 298,
@@ -431,8 +431,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 268.1666666666667,
-        "sell_avg_24h": 127.64083333333333
+        "buy_avg_24h": 265.45454545454544,
+        "sell_avg_24h": 129.15363636363637
       },
       {
         "item_name": "点金石",
@@ -440,7 +440,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyUpgradeToRare.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 3.85,
+        "buy_avg_yesterday": 3.8545454545454545,
         "sell_avg_yesterday": 0.01,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -455,7 +455,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 3.85,
+        "buy_avg_24h": 3.8545454545454545,
         "sell_avg_24h": 0.01
       },
       {
@@ -488,8 +488,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyVaal.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 16.583333333333332,
-        "sell_avg_yesterday": 8.916666666666666,
+        "buy_avg_yesterday": 17.363636363636363,
+        "sell_avg_yesterday": 9.272727272727273,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 20,
@@ -503,8 +503,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 16.583333333333332,
-        "sell_avg_24h": 8.916666666666666
+        "buy_avg_24h": 17.363636363636363,
+        "sell_avg_24h": 9.272727272727273
       },
       {
         "item_name": "破溃宝珠",
@@ -512,8 +512,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/FracturingOrb.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 10.24,
-        "sell_avg_yesterday": 8.698333333333334,
+        "buy_avg_yesterday": 10.181818181818182,
+        "sell_avg_yesterday": 8.700909090909091,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 10,
@@ -527,8 +527,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 10.24,
-        "sell_avg_24h": 8.698333333333334
+        "buy_avg_24h": 10.181818181818182,
+        "sell_avg_24h": 8.700909090909091
       },
       {
         "item_name": "磨刀石",
@@ -536,7 +536,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyWeaponQuality.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 9.905,
+        "buy_avg_yesterday": 9.987272727272726,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -551,7 +551,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 9.905,
+        "buy_avg_24h": 9.987272727272726,
         "sell_avg_24h": 0
       },
       {
@@ -560,8 +560,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyModValues.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 1839.7983333333334,
-        "sell_avg_yesterday": 1233.75,
+        "buy_avg_yesterday": 1851.2081818181819,
+        "sell_avg_yesterday": 1209.5454545454545,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 2000,
@@ -575,8 +575,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 1839.7983333333334,
-        "sell_avg_24h": 1233.75
+        "buy_avg_24h": 1851.2081818181819,
+        "sell_avg_24h": 1209.5454545454545
       },
       {
         "item_name": "神秘钥匙",
@@ -632,8 +632,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/HinekorasLock.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 1880.25,
-        "sell_avg_yesterday": 1728.6666666666667,
+        "buy_avg_yesterday": 1880.3636363636363,
+        "sell_avg_yesterday": 1730.909090909091,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 1888,
@@ -647,8 +647,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 1880.25,
-        "sell_avg_24h": 1728.6666666666667
+        "buy_avg_24h": 1880.3636363636363,
+        "sell_avg_24h": 1730.909090909091
       },
       {
         "item_name": "高等工匠石",
@@ -656,8 +656,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyRerollSocketNumbers02.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 39.44416666666667,
-        "sell_avg_yesterday": 1.6,
+        "buy_avg_yesterday": 40,
+        "sell_avg_yesterday": 1.6666666666666667,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 40,
@@ -671,8 +671,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 39.44416666666667,
-        "sell_avg_24h": 1.6
+        "buy_avg_24h": 40,
+        "sell_avg_24h": 1.6666666666666667
       },
       {
         "item_name": "高级增幅石",
@@ -680,7 +680,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToMagic.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 9.825833333333334,
+        "buy_avg_yesterday": 9.582727272727272,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -695,7 +695,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 9.825833333333334,
+        "buy_avg_24h": 9.582727272727272,
         "sell_avg_24h": 0
       },
       {
@@ -728,8 +728,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyAddModToRare.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 95,
-        "sell_avg_yesterday": 3.3000000000000003,
+        "buy_avg_yesterday": 96.81818181818181,
+        "sell_avg_yesterday": 3.4300000000000006,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 99,
@@ -743,8 +743,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 95,
-        "sell_avg_24h": 3.3000000000000003
+        "buy_avg_24h": 96.81818181818181,
+        "sell_avg_24h": 3.4300000000000006
       },
       {
         "item_name": "高级混沌石",
@@ -752,7 +752,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/CurrencyRerollRare.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 749.1666666666666,
+        "buy_avg_yesterday": 749.0909090909091,
         "sell_avg_yesterday": 375,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -767,7 +767,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 749.1666666666666,
+        "buy_avg_24h": 749.0909090909091,
         "sell_avg_24h": 375
       },
       {
@@ -805,7 +805,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystPhysical.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 3.0833333333333335,
+        "buy_avg_yesterday": 3.090909090909091,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -820,7 +820,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 3.0833333333333335,
+        "buy_avg_24h": 3.090909090909091,
         "sell_avg_24h": 0
       },
       {
@@ -829,7 +829,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystCaster.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 21.25,
+        "buy_avg_yesterday": 21.363636363636363,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -844,7 +844,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 21.25,
+        "buy_avg_24h": 21.363636363636363,
         "sell_avg_24h": 0
       },
       {
@@ -853,7 +853,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystChaos.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 76.5,
+        "buy_avg_yesterday": 76.18181818181819,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -868,7 +868,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 76.5,
+        "buy_avg_24h": 76.18181818181819,
         "sell_avg_24h": 0
       },
       {
@@ -902,7 +902,7 @@
         "buy_avg": 0,
         "sell_avg": 0,
         "buy_avg_yesterday": 80,
-        "sell_avg_yesterday": 9.083333333333334,
+        "sell_avg_yesterday": 9.227272727272727,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 80,
@@ -917,7 +917,7 @@
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
         "buy_avg_24h": 80,
-        "sell_avg_24h": 9.083333333333334
+        "sell_avg_24h": 9.227272727272727
       },
       {
         "item_name": "甲壳催化剂",
@@ -925,7 +925,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystDefences.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 207.85,
+        "buy_avg_yesterday": 206.54545454545453,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -940,7 +940,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 207.85,
+        "buy_avg_24h": 206.54545454545453,
         "sell_avg_24h": 0
       },
       {
@@ -949,7 +949,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystMana.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 62.598333333333336,
+        "buy_avg_yesterday": 64.65272727272728,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -964,7 +964,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 62.598333333333336,
+        "buy_avg_24h": 64.65272727272728,
         "sell_avg_24h": 0
       },
       {
@@ -997,8 +997,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystCaster.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 19.0575,
-        "sell_avg_yesterday": 15.666666666666666,
+        "buy_avg_yesterday": 18.990909090909092,
+        "sell_avg_yesterday": 15.727272727272727,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 17,
@@ -1012,8 +1012,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 19.0575,
-        "sell_avg_24h": 15.666666666666666
+        "buy_avg_24h": 18.990909090909092,
+        "sell_avg_24h": 15.727272727272727
       },
       {
         "item_name": "精炼夏乌拉催化剂",
@@ -1045,7 +1045,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystAttribute.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 452.5,
+        "buy_avg_yesterday": 449.09090909090907,
         "sell_avg_yesterday": 100,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -1060,7 +1060,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 452.5,
+        "buy_avg_24h": 449.09090909090907,
         "sell_avg_24h": 100
       },
       {
@@ -1069,7 +1069,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystCold.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 88.5,
+        "buy_avg_yesterday": 88.54545454545455,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -1084,7 +1084,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 88.5,
+        "buy_avg_24h": 88.54545454545455,
         "sell_avg_24h": 0
       },
       {
@@ -1165,7 +1165,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystNecrotic.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 550.9166666666666,
+        "buy_avg_yesterday": 555.5454545454545,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -1180,7 +1180,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 550.9166666666666,
+        "buy_avg_24h": 555.5454545454545,
         "sell_avg_24h": 0
       },
       {
@@ -1237,7 +1237,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystAttack.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 12.458333333333334,
+        "buy_avg_yesterday": 12.318181818181818,
         "sell_avg_yesterday": 8,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -1252,7 +1252,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 12.458333333333334,
+        "buy_avg_24h": 12.318181818181818,
         "sell_avg_24h": 8
       },
       {
@@ -1261,7 +1261,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/JewelCatalystSpeed.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 133.75,
+        "buy_avg_yesterday": 134.0909090909091,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -1276,7 +1276,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 133.75,
+        "buy_avg_24h": 134.0909090909091,
         "sell_avg_24h": 0
       },
       {
@@ -1285,8 +1285,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystFire.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 32.708333333333336,
-        "sell_avg_yesterday": 20,
+        "buy_avg_yesterday": 26.59090909090909,
+        "sell_avg_yesterday": 19,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 18.5,
@@ -1300,8 +1300,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 32.708333333333336,
-        "sell_avg_24h": 20
+        "buy_avg_24h": 26.59090909090909,
+        "sell_avg_24h": 19
       },
       {
         "item_name": "腐化催化剂",
@@ -1309,7 +1309,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystNecrotic.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 36.666666666666664,
+        "buy_avg_yesterday": 38.18181818181818,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -1324,7 +1324,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 36.666666666666664,
+        "buy_avg_24h": 38.18181818181818,
         "sell_avg_24h": 0
       },
       {
@@ -1333,7 +1333,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachCatalystLightning.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 8.5,
+        "buy_avg_yesterday": 8.545454545454545,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -1348,7 +1348,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 8.5,
+        "buy_avg_24h": 8.545454545454545,
         "sell_avg_24h": 0
       },
       {
@@ -1482,7 +1482,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/OlrothCrest.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.4216666666666667,
+        "buy_avg_yesterday": 0.42,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -1497,7 +1497,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.4216666666666667,
+        "buy_avg_24h": 0.42,
         "sell_avg_24h": 0
       },
       {
@@ -1535,7 +1535,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/AbyssalEyeSocketables/UlamansGaze.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 3.7916666666666665,
+        "buy_avg_yesterday": 3.772727272727273,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -1550,7 +1550,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 3.7916666666666665,
+        "buy_avg_24h": 3.772727272727273,
         "sell_avg_24h": 0
       },
       {
@@ -1607,7 +1607,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/AbyssalEyeSocketables/TecrodsGaze.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 10.083333333333334,
+        "buy_avg_yesterday": 10.090909090909092,
         "sell_avg_yesterday": 8,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -1622,7 +1622,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 10.083333333333334,
+        "buy_avg_24h": 10.090909090909092,
         "sell_avg_24h": 8
       }
     ]
@@ -1636,7 +1636,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/PerfectVerisium.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 1.5,
+        "buy_avg_yesterday": 1.3636363636363635,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -1651,7 +1651,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 1.5,
+        "buy_avg_24h": 1.3636363636363635,
         "sell_avg_24h": 0
       },
       {
@@ -1684,8 +1684,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/Alloy4.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.9558333333333332,
-        "sell_avg_yesterday": 0.4500000000000001,
+        "buy_avg_yesterday": 0.9518181818181817,
+        "sell_avg_yesterday": 0.4454545454545455,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 0.5,
@@ -1699,8 +1699,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.9558333333333332,
-        "sell_avg_24h": 0.4500000000000001
+        "buy_avg_24h": 0.9518181818181817,
+        "sell_avg_24h": 0.4454545454545455
       },
       {
         "item_name": "扩展合金",
@@ -1708,7 +1708,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/StandardVerisium.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 115,
+        "buy_avg_yesterday": 114.54545454545455,
         "sell_avg_yesterday": 25,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -1723,7 +1723,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 115,
+        "buy_avg_24h": 114.54545454545455,
         "sell_avg_24h": 25
       },
       {
@@ -1780,7 +1780,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/CelestialVerisium.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 166.125,
+        "buy_avg_yesterday": 163.13636363636363,
         "sell_avg_yesterday": 30,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -1795,7 +1795,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 166.125,
+        "buy_avg_24h": 163.13636363636363,
         "sell_avg_24h": 30
       },
       {
@@ -1876,8 +1876,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RefinedVerisium.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.08800000000000004,
-        "sell_avg_yesterday": 0.021666666666666667,
+        "buy_avg_yesterday": 0.07555555555555557,
+        "sell_avg_yesterday": 0.024,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 0.03,
@@ -1891,8 +1891,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.08800000000000004,
-        "sell_avg_24h": 0.021666666666666667
+        "buy_avg_24h": 0.07555555555555557,
+        "sell_avg_24h": 0.024
       },
       {
         "item_name": "超凡合金",
@@ -1900,7 +1900,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/Alloy5.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 3.0833333333333335,
+        "buy_avg_yesterday": 3.090909090909091,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -1915,7 +1915,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 3.0833333333333335,
+        "buy_avg_24h": 3.090909090909091,
         "sell_avg_24h": 0
       },
       {
@@ -1924,8 +1924,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/PureVerisium.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 37,
-        "sell_avg_yesterday": 28.083333333333332,
+        "buy_avg_yesterday": 35.36363636363637,
+        "sell_avg_yesterday": 27.818181818181817,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 31,
@@ -1939,8 +1939,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 37,
-        "sell_avg_24h": 28.083333333333332
+        "buy_avg_24h": 35.36363636363637,
+        "sell_avg_24h": 27.818181818181817
       },
       {
         "item_name": "适性合金",
@@ -1948,7 +1948,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ChippedVerisium.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 30.181818181818183,
+        "buy_avg_yesterday": 30.2,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -1963,7 +1963,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 30.181818181818183,
+        "buy_avg_24h": 30.2,
         "sell_avg_24h": 0
       },
       {
@@ -2025,8 +2025,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PerfectSoulCores/SoulCoreSoul.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 243.33333333333334,
-        "sell_avg_yesterday": 100.16666666666667,
+        "buy_avg_yesterday": 243.1818181818182,
+        "sell_avg_yesterday": 100.0909090909091,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 243,
@@ -2040,8 +2040,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 243.33333333333334,
-        "sell_avg_24h": 100.16666666666667
+        "buy_avg_24h": 243.1818181818182,
+        "sell_avg_24h": 100.0909090909091
       },
       {
         "item_name": "奇塔夸雷特的圣典",
@@ -2074,7 +2074,7 @@
         "buy_avg": 0,
         "sell_avg": 0,
         "buy_avg_yesterday": 17,
-        "sell_avg_yesterday": 4.5,
+        "sell_avg_yesterday": 4.590909090909091,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 17,
@@ -2089,7 +2089,7 @@
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
         "buy_avg_24h": 17,
-        "sell_avg_24h": 4.5
+        "sell_avg_24h": 4.590909090909091
       },
       {
         "item_name": "瓜铁雷兹的圣典",
@@ -2097,8 +2097,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PerfectSoulCores/SoulCoreBlood.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 11.666666666666666,
-        "sell_avg_yesterday": 1.0909090909090908,
+        "buy_avg_yesterday": 11.363636363636363,
+        "sell_avg_yesterday": 1.1,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 10,
@@ -2112,8 +2112,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 11.666666666666666,
-        "sell_avg_24h": 1.0909090909090908
+        "buy_avg_24h": 11.363636363636363,
+        "sell_avg_24h": 1.1
       }
     ]
   },
@@ -2126,8 +2126,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionLogbook5.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.10416666666666669,
-        "sell_avg_yesterday": 0.07181818181818184,
+        "buy_avg_yesterday": 0.10090909090909092,
+        "sell_avg_yesterday": 0.07200000000000002,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 0.08,
@@ -2141,8 +2141,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.10416666666666669,
-        "sell_avg_24h": 0.07181818181818184
+        "buy_avg_24h": 0.10090909090909092,
+        "sell_avg_24h": 0.07200000000000002
       },
       {
         "item_name": "危难的命运",
@@ -2150,8 +2150,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/TrialmasterKey2.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 6.445833333333334,
-        "sell_avg_yesterday": 4.530833333333334,
+        "buy_avg_yesterday": 6.486363636363635,
+        "sell_avg_yesterday": 4.5181818181818185,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 6.9,
@@ -2165,8 +2165,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 6.445833333333334,
-        "sell_avg_24h": 4.530833333333334
+        "buy_avg_24h": 6.486363636363635,
+        "sell_avg_24h": 4.5181818181818185
       },
       {
         "item_name": "君王之颅",
@@ -2174,7 +2174,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/QuestItems/KingoftheMistHead.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.6166666666666667,
+        "buy_avg_yesterday": 0.6154545454545456,
         "sell_avg_yesterday": 0.5300000000000001,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -2189,7 +2189,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.6166666666666667,
+        "buy_avg_24h": 0.6154545454545456,
         "sell_avg_24h": 0.5300000000000001
       },
       {
@@ -2198,8 +2198,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/TrialmasterKey1.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 5.2625,
-        "sell_avg_yesterday": 4.0391666666666675,
+        "buy_avg_yesterday": 5.286363636363637,
+        "sell_avg_yesterday": 4.042727272727273,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 5,
@@ -2213,8 +2213,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 5.2625,
-        "sell_avg_24h": 4.0391666666666675
+        "buy_avg_24h": 5.286363636363637,
+        "sell_avg_24h": 4.042727272727273
       },
       {
         "item_name": "暗影呼唤",
@@ -2222,7 +2222,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Ritual/RitualEffigyPieces.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 142.66666666666666,
+        "buy_avg_yesterday": 142,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -2237,7 +2237,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 142.66666666666666,
+        "buy_avg_24h": 142,
         "sell_avg_24h": 0
       },
       {
@@ -2246,12 +2246,12 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Maps/LabyrinthHarvest.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 2.100833333333333,
-        "sell_avg_yesterday": 1.6508333333333332,
+        "buy_avg_yesterday": 2.0827272727272725,
+        "sell_avg_yesterday": 1.590681818181818,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 1.6,
-        "latest_sell1": 1.7,
+        "latest_sell1": 1.6125,
         "latest_datetime": "2026-11-28 23:00:00",
         "prev_buy1": 1.75,
         "prev_buy1_datetime": "2026-11-28 22:00:00",
@@ -2261,8 +2261,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 2.100833333333333,
-        "sell_avg_24h": 1.6508333333333332
+        "buy_avg_24h": 2.0827272727272725,
+        "sell_avg_24h": 1.590681818181818
       },
       {
         "item_name": "梦魇拟像裂片",
@@ -2294,8 +2294,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/TrialmasterKey3.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 5.303333333333334,
-        "sell_avg_yesterday": 3.9324999999999997,
+        "buy_avg_yesterday": 5.298181818181818,
+        "sell_avg_yesterday": 3.880909090909091,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 5,
@@ -2309,8 +2309,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 5.303333333333334,
-        "sell_avg_24h": 3.9324999999999997
+        "buy_avg_24h": 5.298181818181818,
+        "sell_avg_24h": 3.880909090909091
       },
       {
         "item_name": "裂隙石",
@@ -2318,7 +2318,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/Breachstone.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 840,
+        "buy_avg_yesterday": 845.4545454545455,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -2333,7 +2333,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 840,
+        "buy_avg_24h": 845.4545454545455,
         "sell_avg_24h": 0
       },
       {
@@ -2342,7 +2342,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachstoneSplinter.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 5.033333333333333,
+        "buy_avg_yesterday": 5.027272727272727,
         "sell_avg_yesterday": 5,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -2357,7 +2357,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 5.033333333333333,
+        "buy_avg_24h": 5.027272727272727,
         "sell_avg_24h": 5
       },
       {
@@ -2366,8 +2366,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/QuestItems/PinnacleKey2.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 7.465833333333333,
-        "sell_avg_yesterday": 6.833333333333332,
+        "buy_avg_yesterday": 7.4818181818181815,
+        "sell_avg_yesterday": 6.818181818181818,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 7,
@@ -2381,8 +2381,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 7.465833333333333,
-        "sell_avg_24h": 6.833333333333332
+        "buy_avg_24h": 7.4818181818181815,
+        "sell_avg_24h": 6.818181818181818
       },
       {
         "item_name": "谒王之约",
@@ -2390,7 +2390,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Ritual/VoodooKingEffigy.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.09083333333333332,
+        "buy_avg_yesterday": 0.09090909090909088,
         "sell_avg_yesterday": 0.05000000000000001,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -2405,7 +2405,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.09083333333333332,
+        "buy_avg_24h": 0.09090909090909088,
         "sell_avg_24h": 0.05000000000000001
       },
       {
@@ -2414,8 +2414,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorEgg.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 2.69,
-        "sell_avg_yesterday": 2.0166666666666666,
+        "buy_avg_yesterday": 2.7327272727272724,
+        "sell_avg_yesterday": 2.018181818181818,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 3,
@@ -2429,8 +2429,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 2.69,
-        "sell_avg_24h": 2.0166666666666666
+        "buy_avg_24h": 2.7327272727272724,
+        "sell_avg_24h": 2.018181818181818
       },
       {
         "item_name": "起源核心",
@@ -2438,7 +2438,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorSeedEggCombined.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 7.208333333333333,
+        "buy_avg_yesterday": 7.2727272727272725,
         "sell_avg_yesterday": 5,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -2453,7 +2453,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 7.208333333333333,
+        "buy_avg_24h": 7.2727272727272725,
         "sell_avg_24h": 5
       },
       {
@@ -2462,8 +2462,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/PrecursorSeed.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 2.5291666666666663,
-        "sell_avg_yesterday": 1.8499999999999999,
+        "buy_avg_yesterday": 2.547272727272727,
+        "sell_avg_yesterday": 1.8363636363636362,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 2.83,
@@ -2477,8 +2477,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 2.5291666666666663,
-        "sell_avg_24h": 1.8499999999999999
+        "buy_avg_24h": 2.547272727272727,
+        "sell_avg_24h": 1.8363636363636362
       },
       {
         "item_name": "远古危机碎片",
@@ -2486,7 +2486,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/QuestItems/PinnacleKey1.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 147.3,
+        "buy_avg_yesterday": 147,
         "sell_avg_yesterday": 144,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -2501,7 +2501,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 147.3,
+        "buy_avg_24h": 147,
         "sell_avg_24h": 144
       },
       {
@@ -2510,7 +2510,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/QuestItems/PinnacleKey3.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 100.08333333333333,
+        "buy_avg_yesterday": 100.0909090909091,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -2525,7 +2525,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 100.08333333333333,
+        "buy_avg_24h": 100.0909090909091,
         "sell_avg_24h": 0
       }
     ]
@@ -2664,7 +2664,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/UniqueConstructsEmotion.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 1125.8333333333333,
+        "buy_avg_yesterday": 1127.1818181818182,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -2679,7 +2679,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 1125.8333333333333,
+        "buy_avg_24h": 1127.1818181818182,
         "sell_avg_24h": 0
       },
       {
@@ -2712,8 +2712,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/UniqueBeastEmotion.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 1.6216666666666664,
-        "sell_avg_yesterday": 1.23,
+        "buy_avg_yesterday": 1.6327272727272726,
+        "sell_avg_yesterday": 1.2327272727272727,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 2,
@@ -2727,8 +2727,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 1.6216666666666664,
-        "sell_avg_24h": 1.23
+        "buy_avg_24h": 1.6327272727272726,
+        "sell_avg_24h": 1.2327272727272727
       },
       {
         "item_name": "浓缩的液化孤独",
@@ -2976,7 +2976,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimlessUniqueConstructsEmotion.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 54.5,
+        "buy_avg_yesterday": 56.72727272727273,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -2991,7 +2991,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 54.5,
+        "buy_avg_24h": 56.72727272727273,
         "sell_avg_24h": 0
       },
       {
@@ -3000,7 +3000,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimelessUniqueHumansEmotion.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 18.75,
+        "buy_avg_yesterday": 19.818181818181817,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -3015,7 +3015,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 18.75,
+        "buy_avg_24h": 19.818181818181817,
         "sell_avg_24h": 0
       },
       {
@@ -3024,8 +3024,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimelessUniqueBeastEmotion.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 3.8833333333333333,
-        "sell_avg_yesterday": 2.891666666666667,
+        "buy_avg_yesterday": 3.9181818181818184,
+        "sell_avg_yesterday": 2.881818181818182,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 3.5,
@@ -3039,8 +3039,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 3.8833333333333333,
-        "sell_avg_24h": 2.891666666666667
+        "buy_avg_24h": 3.9181818181818184,
+        "sell_avg_24h": 2.881818181818182
       },
       {
         "item_name": "远古浓缩的液化孤独",
@@ -3168,7 +3168,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/DistilledEmotions/TimelostDistilledDisgust.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 81.66666666666667,
+        "buy_avg_yesterday": 80.9090909090909,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -3183,7 +3183,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 81.66666666666667,
+        "buy_avg_24h": 80.9090909090909,
         "sell_avg_24h": 0
       },
       {
@@ -3293,8 +3293,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Breach/BreachDesecration.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 4.416666666666667,
-        "sell_avg_yesterday": 2.0166666666666666,
+        "buy_avg_yesterday": 4,
+        "sell_avg_yesterday": 2.018181818181818,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 3,
@@ -3308,8 +3308,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 4.416666666666667,
-        "sell_avg_24h": 2.0166666666666666
+        "buy_avg_24h": 4,
+        "sell_avg_24h": 2.018181818181818
       },
       {
         "item_name": "啃噬肋骨",
@@ -3389,8 +3389,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/AncientRibs.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 4.64,
-        "sell_avg_yesterday": 3.1675000000000004,
+        "buy_avg_yesterday": 4.759090909090909,
+        "sell_avg_yesterday": 3.246818181818182,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 5,
@@ -3404,8 +3404,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 4.64,
-        "sell_avg_24h": 3.1675000000000004
+        "buy_avg_24h": 4.759090909090909,
+        "sell_avg_24h": 3.246818181818182
       },
       {
         "item_name": "远古锁骨",
@@ -3413,8 +3413,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/AncientClavicle.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 4.2749999999999995,
-        "sell_avg_yesterday": 3.5733333333333337,
+        "buy_avg_yesterday": 4.3,
+        "sell_avg_yesterday": 3.5645454545454545,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 4,
@@ -3428,8 +3428,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 4.2749999999999995,
-        "sell_avg_24h": 3.5733333333333337
+        "buy_avg_24h": 4.3,
+        "sell_avg_24h": 3.5645454545454545
       },
       {
         "item_name": "远古颚骨",
@@ -3437,8 +3437,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/AncientJawbone.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 3.1675000000000004,
-        "sell_avg_yesterday": 2.0416666666666665,
+        "buy_avg_yesterday": 3.1827272727272726,
+        "sell_avg_yesterday": 1.9443181818181818,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 2.5,
@@ -3452,8 +3452,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 3.1675000000000004,
-        "sell_avg_24h": 2.0416666666666665
+        "buy_avg_24h": 3.1827272727272726,
+        "sell_avg_24h": 1.9443181818181818
       },
       {
         "item_name": "遗存头骨",
@@ -3461,8 +3461,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Abyss/PreservedCranium.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 40.791666666666664,
-        "sell_avg_yesterday": 36.75,
+        "buy_avg_yesterday": 41.22727272727273,
+        "sell_avg_yesterday": 36.90909090909091,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 37.5,
@@ -3476,8 +3476,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 40.791666666666664,
-        "sell_avg_24h": 36.75
+        "buy_avg_24h": 41.22727272727273,
+        "sell_avg_24h": 36.90909090909091
       },
       {
         "item_name": "遗存椎骨",
@@ -3586,8 +3586,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Delirium/DeliriumEndgameSocketable.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 107.83333333333333,
-        "sell_avg_yesterday": 98.83333333333333,
+        "buy_avg_yesterday": 107.45454545454545,
+        "sell_avg_yesterday": 98.27272727272727,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 108,
@@ -3601,8 +3601,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 107.83333333333333,
-        "sell_avg_24h": 98.83333333333333
+        "buy_avg_24h": 107.45454545454545,
+        "sell_avg_24h": 98.27272727272727
       }
     ]
   },
@@ -3639,8 +3639,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionGemCurrencyPowerful.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 37.66416666666667,
-        "sell_avg_yesterday": 23.75,
+        "buy_avg_yesterday": 37.63363636363636,
+        "sell_avg_yesterday": 23.636363636363637,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 37,
@@ -3654,8 +3654,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 37.66416666666667,
-        "sell_avg_24h": 23.75
+        "buy_avg_24h": 37.63363636363636,
+        "sell_avg_24h": 23.636363636363637
       },
       {
         "item_name": "炽焰溶剂",
@@ -3884,7 +3884,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/RareSoulCoreMarks.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 49.166666666666664,
+        "buy_avg_yesterday": 49.09090909090909,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -3899,7 +3899,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 49.166666666666664,
+        "buy_avg_24h": 49.09090909090909,
         "sell_avg_24h": 0
       },
       {
@@ -4340,7 +4340,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreTriElement.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 3.5,
+        "buy_avg_yesterday": 3.4545454545454546,
         "sell_avg_yesterday": 0.019999999999999997,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -4355,7 +4355,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 3.5,
+        "buy_avg_24h": 3.4545454545454546,
         "sell_avg_24h": 0.019999999999999997
       },
       {
@@ -4364,7 +4364,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreCrit.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.03333333333333335,
+        "buy_avg_yesterday": 0.03454545454545455,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -4379,7 +4379,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.03333333333333335,
+        "buy_avg_24h": 0.03454545454545455,
         "sell_avg_24h": 0
       },
       {
@@ -4628,8 +4628,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Harvest/SacredLifeforce.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 113.80500000000002,
-        "sell_avg_yesterday": 16.25,
+        "buy_avg_yesterday": 111.60545454545455,
+        "sell_avg_yesterday": 16.181818181818183,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 95,
@@ -4643,8 +4643,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 113.80500000000002,
-        "sell_avg_24h": 16.25
+        "buy_avg_24h": 111.60545454545455,
+        "sell_avg_24h": 16.181818181818183
       },
       {
         "item_name": "肖佩克的力量灵核",
@@ -4676,7 +4676,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/GreaterSoulCoreLightning.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 8.666666666666666,
+        "buy_avg_yesterday": 8.545454545454545,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -4691,7 +4691,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 8.666666666666666,
+        "buy_avg_24h": 8.545454545454545,
         "sell_avg_24h": 0
       },
       {
@@ -4772,7 +4772,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/SoulCores/SoulCoreSpecialHelmet.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 75.08333333333333,
+        "buy_avg_yesterday": 72.72727272727273,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -4787,7 +4787,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 75.08333333333333,
+        "buy_avg_24h": 72.72727272727273,
         "sell_avg_24h": 0
       },
       {
@@ -4875,8 +4875,8 @@
         "latest_buy1": 1,
         "latest_sell1": 0,
         "latest_datetime": "2026-11-28 23:00:00",
-        "prev_buy1": 1,
-        "prev_buy1_datetime": "2026-11-28 12:00:00",
+        "prev_buy1": 0,
+        "prev_buy1_datetime": "",
         "error": false,
         "error_info": "",
         "currency_unit": "e",
@@ -4897,8 +4897,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/IncursionGreaterVaalOrb.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 17.0975,
-        "sell_avg_yesterday": 14.083333333333334,
+        "buy_avg_yesterday": 17.10636363636364,
+        "sell_avg_yesterday": 14.272727272727273,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 17,
@@ -4912,8 +4912,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 17.0975,
-        "sell_avg_24h": 14.083333333333334
+        "buy_avg_24h": 17.10636363636364,
+        "sell_avg_24h": 14.272727272727273
       },
       {
         "item_name": "核心失稳装置",
@@ -4945,8 +4945,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/VaalCatalyst.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 4.350833333333333,
-        "sell_avg_yesterday": 3.9166666666666665,
+        "buy_avg_yesterday": 4.334545454545455,
+        "sell_avg_yesterday": 3.9545454545454546,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 4.7,
@@ -4960,8 +4960,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 4.350833333333333,
-        "sell_avg_24h": 3.9166666666666665
+        "buy_avg_24h": 4.334545454545455,
+        "sell_avg_24h": 3.9545454545454546
       },
       {
         "item_name": "瓦尔培育宝珠",
@@ -4969,8 +4969,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/IncursionHistoricVaalOrb.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 2.8833333333333333,
-        "sell_avg_yesterday": 1.9166666666666667,
+        "buy_avg_yesterday": 2.85,
+        "sell_avg_yesterday": 1.9090909090909092,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 3,
@@ -4984,8 +4984,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 2.8833333333333333,
-        "sell_avg_24h": 1.9166666666666667
+        "buy_avg_24h": 2.85,
+        "sell_avg_24h": 1.9090909090909092
       },
       {
         "item_name": "瓦尔护甲师注能装置",
@@ -5089,8 +5089,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/IncursionCraftingOrbs/IncursionCrystallisedCorruption.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 8.951666666666666,
-        "sell_avg_yesterday": 8.016666666666666,
+        "buy_avg_yesterday": 8.947272727272727,
+        "sell_avg_yesterday": 8.018181818181818,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 9,
@@ -5104,8 +5104,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 8.951666666666666,
-        "sell_avg_24h": 8.016666666666666
+        "buy_avg_24h": 8.947272727272727,
+        "sell_avg_24h": 8.018181818181818
       },
       {
         "item_name": "萃取石",
@@ -5219,7 +5219,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune11.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 23.333333333333332,
+        "buy_avg_yesterday": 23.272727272727273,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -5234,7 +5234,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 23.333333333333332,
+        "buy_avg_24h": 23.272727272727273,
         "sell_avg_24h": 0
       },
       {
@@ -5315,7 +5315,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneDex.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.9583333333333334,
+        "buy_avg_yesterday": 0.9545454545454546,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -5330,7 +5330,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.9583333333333334,
+        "buy_avg_24h": 0.9545454545454546,
         "sell_avg_24h": 0
       },
       {
@@ -5363,7 +5363,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune6.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 195,
+        "buy_avg_yesterday": 193.33333333333334,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -5378,7 +5378,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 195,
+        "buy_avg_24h": 193.33333333333334,
         "sell_avg_24h": 0
       },
       {
@@ -5387,7 +5387,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard8.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 23.666666666666668,
+        "buy_avg_yesterday": 23.545454545454547,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -5402,7 +5402,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 23.666666666666668,
+        "buy_avg_24h": 23.545454545454547,
         "sell_avg_24h": 0
       },
       {
@@ -5435,7 +5435,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune13.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 129.83333333333334,
+        "buy_avg_yesterday": 127.18181818181819,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -5450,7 +5450,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 129.83333333333334,
+        "buy_avg_24h": 127.18181818181819,
         "sell_avg_24h": 0
       },
       {
@@ -5507,7 +5507,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard9.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 53.916666666666664,
+        "buy_avg_yesterday": 56.09090909090909,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -5522,7 +5522,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 53.916666666666664,
+        "buy_avg_24h": 56.09090909090909,
         "sell_avg_24h": 0
       },
       {
@@ -5555,7 +5555,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRune3.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 1.5,
+        "buy_avg_yesterday": 1.4545454545454546,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -5570,7 +5570,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 1.5,
+        "buy_avg_24h": 1.4545454545454546,
         "sell_avg_24h": 0
       },
       {
@@ -5579,7 +5579,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune15.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 126.25,
+        "buy_avg_yesterday": 126,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -5594,7 +5594,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 126.25,
+        "buy_avg_24h": 126,
         "sell_avg_24h": 0
       },
       {
@@ -5627,7 +5627,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune12.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 4.75,
+        "buy_avg_yesterday": 4.7272727272727275,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -5642,7 +5642,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 4.75,
+        "buy_avg_24h": 4.7272727272727275,
         "sell_avg_24h": 0
       },
       {
@@ -5747,7 +5747,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/UpgradeRune.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 759.1666666666666,
+        "buy_avg_yesterday": 755.4545454545455,
         "sell_avg_yesterday": 150,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -5762,7 +5762,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 759.1666666666666,
+        "buy_avg_24h": 755.4545454545455,
         "sell_avg_24h": 150
       },
       {
@@ -5771,7 +5771,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ElementalConversionRuneCold.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 53.333333333333336,
+        "buy_avg_yesterday": 53.63636363636363,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -5786,7 +5786,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 53.333333333333336,
+        "buy_avg_24h": 53.63636363636363,
         "sell_avg_24h": 0
       },
       {
@@ -5867,8 +5867,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRuneUnique.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 335.8333333333333,
-        "sell_avg_yesterday": 265.9166666666667,
+        "buy_avg_yesterday": 330.72727272727275,
+        "sell_avg_yesterday": 264.54545454545456,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 292,
@@ -5882,8 +5882,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 335.8333333333333,
-        "sell_avg_24h": 265.9166666666667
+        "buy_avg_24h": 330.72727272727275,
+        "sell_avg_24h": 264.54545454545456
       },
       {
         "item_name": "女巫阿桑德拉的智慧符文",
@@ -5939,7 +5939,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/WardRegenerationPerfect.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 21.333333333333332,
+        "buy_avg_yesterday": 21.181818181818183,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -5954,7 +5954,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 21.333333333333332,
+        "buy_avg_24h": 21.181818181818183,
         "sell_avg_24h": 0
       },
       {
@@ -6035,7 +6035,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneAccuracy.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 3.5833333333333335,
+        "buy_avg_yesterday": 3.5454545454545454,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -6050,7 +6050,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 3.5833333333333335,
+        "buy_avg_24h": 3.5454545454545454,
         "sell_avg_24h": 0
       },
       {
@@ -6177,24 +6177,24 @@
         "item_name": "完美身躯符文",
         "engname": "Perfect Body Rune",
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneLife.webp",
-        "buy_avg": 0,
+        "buy_avg": 5.8,
         "sell_avg": 0,
-        "buy_avg_yesterday": 50,
+        "buy_avg_yesterday": 5.7749999999999995,
         "sell_avg_yesterday": 0,
-        "buy_avg_ratio": null,
+        "buy_avg_ratio": 0.43,
         "sell_avg_ratio": null,
-        "latest_buy1": 50,
+        "latest_buy1": 6,
         "latest_sell1": 0,
         "latest_datetime": "2026-11-28 12:00:00",
-        "prev_buy1": 0,
-        "prev_buy1_datetime": "",
-        "error": false,
-        "error_info": "",
+        "prev_buy1": 6,
+        "prev_buy1_datetime": "2026-11-28 11:00:00",
+        "error": true,
+        "error_info": "数据已过时超过24h",
         "currency_unit": "d",
         "anomaly_count": 0,
-        "buy_avg_12h": 0,
+        "buy_avg_12h": 5.8,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 50,
+        "buy_avg_24h": 5.7749999999999995,
         "sell_avg_24h": 0
       },
       {
@@ -6227,7 +6227,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/PerfectRuneEnhance.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 2.6666666666666665,
+        "buy_avg_yesterday": 2.8181818181818183,
         "sell_avg_yesterday": 1.25,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -6242,7 +6242,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 2.6666666666666665,
+        "buy_avg_24h": 2.8181818181818183,
         "sell_avg_24h": 1.25
       },
       {
@@ -6299,7 +6299,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune20.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 81,
+        "buy_avg_yesterday": 80.36363636363636,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -6314,7 +6314,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 81,
+        "buy_avg_24h": 80.36363636363636,
         "sell_avg_24h": 0
       },
       {
@@ -6419,7 +6419,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune11.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 445,
+        "buy_avg_yesterday": 442.72727272727275,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -6434,7 +6434,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 445,
+        "buy_avg_24h": 442.72727272727275,
         "sell_avg_24h": 0
       },
       {
@@ -6515,7 +6515,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune11.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 195.75,
+        "buy_avg_yesterday": 199.9090909090909,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -6530,7 +6530,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 195.75,
+        "buy_avg_24h": 199.9090909090909,
         "sell_avg_24h": 0
       },
       {
@@ -6563,7 +6563,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune13.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 18.666666666666668,
+        "buy_avg_yesterday": 18.545454545454547,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -6578,7 +6578,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 18.666666666666668,
+        "buy_avg_24h": 18.545454545454547,
         "sell_avg_24h": 0
       },
       {
@@ -6659,8 +6659,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionScienceAncientAugment.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 36.833333333333336,
-        "sell_avg_yesterday": 13.25,
+        "buy_avg_yesterday": 36.81818181818182,
+        "sell_avg_yesterday": 13.363636363636363,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 35,
@@ -6674,8 +6674,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 36.833333333333336,
-        "sell_avg_24h": 13.25
+        "buy_avg_24h": 36.81818181818182,
+        "sell_avg_24h": 13.363636363636363
       },
       {
         "item_name": "新生本能",
@@ -6683,7 +6683,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/ExpeditionWarAncientAugment.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 4.286666666666666,
+        "buy_avg_yesterday": 4.234545454545454,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -6698,7 +6698,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 4.286666666666666,
+        "buy_avg_24h": 4.234545454545454,
         "sell_avg_24h": 0
       },
       {
@@ -6779,7 +6779,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune7.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 43.5,
+        "buy_avg_yesterday": 43.63636363636363,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -6794,7 +6794,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 43.5,
+        "buy_avg_24h": 43.63636363636363,
         "sell_avg_24h": 0
       },
       {
@@ -6803,7 +6803,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune12.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 316.6666666666667,
+        "buy_avg_yesterday": 318.1818181818182,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -6818,7 +6818,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 316.6666666666667,
+        "buy_avg_24h": 318.1818181818182,
         "sell_avg_24h": 0
       },
       {
@@ -6851,7 +6851,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune8.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 533.3333333333334,
+        "buy_avg_yesterday": 536.3636363636364,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -6866,7 +6866,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 533.3333333333334,
+        "buy_avg_24h": 536.3636363636364,
         "sell_avg_24h": 0
       },
       {
@@ -6923,7 +6923,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune4.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 9.166666666666666,
+        "buy_avg_yesterday": 9.181818181818182,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -6938,7 +6938,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 9.166666666666666,
+        "buy_avg_24h": 9.181818181818182,
         "sell_avg_24h": 0
       },
       {
@@ -6947,7 +6947,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune9.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 123.33333333333333,
+        "buy_avg_yesterday": 120.9090909090909,
         "sell_avg_yesterday": 50,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -6962,7 +6962,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 123.33333333333333,
+        "buy_avg_24h": 120.9090909090909,
         "sell_avg_24h": 50
       },
       {
@@ -7019,7 +7019,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune1.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 99.9090909090909,
+        "buy_avg_yesterday": 100.9,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -7034,7 +7034,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 99.9090909090909,
+        "buy_avg_24h": 100.9,
         "sell_avg_24h": 0
       },
       {
@@ -7091,7 +7091,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune2.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 375.8333333333333,
+        "buy_avg_yesterday": 377.27272727272725,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -7106,7 +7106,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 375.8333333333333,
+        "buy_avg_24h": 377.27272727272725,
         "sell_avg_24h": 0
       },
       {
@@ -7115,7 +7115,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRune2.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 3.25,
+        "buy_avg_yesterday": 3.272727272727273,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -7130,7 +7130,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 3.25,
+        "buy_avg_24h": 3.272727272727273,
         "sell_avg_24h": 0
       },
       {
@@ -7187,7 +7187,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/RunicWard19.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 19.166666666666668,
+        "buy_avg_yesterday": 20,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -7202,7 +7202,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 19.166666666666668,
+        "buy_avg_24h": 20,
         "sell_avg_24h": 0
       },
       {
@@ -7235,7 +7235,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune1.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 76.5,
+        "buy_avg_yesterday": 76.36363636363636,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -7250,31 +7250,31 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 76.5,
+        "buy_avg_24h": 76.36363636363636,
         "sell_avg_24h": 0
       },
       {
         "item_name": "碎离之远古符文",
         "engname": "Ancient Rune of Shattering",
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune4.webp",
-        "buy_avg": 0,
+        "buy_avg": 35,
         "sell_avg": 0,
-        "buy_avg_yesterday": 400,
+        "buy_avg_yesterday": 33.125,
         "sell_avg_yesterday": 0,
-        "buy_avg_ratio": null,
+        "buy_avg_ratio": 5.66,
         "sell_avg_ratio": null,
-        "latest_buy1": 400,
+        "latest_buy1": 35,
         "latest_sell1": 0,
         "latest_datetime": "2026-11-28 12:00:00",
-        "prev_buy1": 0,
-        "prev_buy1_datetime": "",
-        "error": false,
-        "error_info": "",
+        "prev_buy1": 35,
+        "prev_buy1_datetime": "2026-11-28 11:00:00",
+        "error": true,
+        "error_info": "数据已过时超过24h",
         "currency_unit": "e",
         "anomaly_count": 0,
-        "buy_avg_12h": 0,
+        "buy_avg_12h": 35,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 400,
+        "buy_avg_24h": 33.125,
         "sell_avg_24h": 0
       },
       {
@@ -7307,7 +7307,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune6.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 293.3333333333333,
+        "buy_avg_yesterday": 292.72727272727275,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -7322,7 +7322,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 293.3333333333333,
+        "buy_avg_24h": 292.72727272727275,
         "sell_avg_24h": 0
       },
       {
@@ -7355,7 +7355,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/AddedWardNormal.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 275,
+        "buy_avg_yesterday": 274.54545454545456,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -7370,7 +7370,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 275,
+        "buy_avg_24h": 274.54545454545456,
         "sell_avg_24h": 0
       },
       {
@@ -7403,7 +7403,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune8.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 9.666666666666666,
+        "buy_avg_yesterday": 9.636363636363637,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -7418,7 +7418,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 9.666666666666666,
+        "buy_avg_24h": 9.636363636363637,
         "sell_avg_24h": 0
       },
       {
@@ -7427,7 +7427,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EndgameRune5.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 1.7749999999999997,
+        "buy_avg_yesterday": 1.7699999999999998,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -7442,7 +7442,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 1.7749999999999997,
+        "buy_avg_24h": 1.7699999999999998,
         "sell_avg_24h": 0
       },
       {
@@ -7475,7 +7475,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune8.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 26.166666666666668,
+        "buy_avg_yesterday": 25.545454545454547,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -7490,7 +7490,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 26.166666666666668,
+        "buy_avg_24h": 25.545454545454547,
         "sell_avg_24h": 0
       },
       {
@@ -7499,7 +7499,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune2.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 30.5,
+        "buy_avg_yesterday": 30.545454545454547,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -7514,7 +7514,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 30.5,
+        "buy_avg_24h": 30.545454545454547,
         "sell_avg_24h": 0
       },
       {
@@ -7619,7 +7619,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune15.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 74.16666666666667,
+        "buy_avg_yesterday": 77.27272727272727,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -7634,7 +7634,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 74.16666666666667,
+        "buy_avg_24h": 77.27272727272727,
         "sell_avg_24h": 0
       },
       {
@@ -7643,7 +7643,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune18.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 54.333333333333336,
+        "buy_avg_yesterday": 54.72727272727273,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -7658,7 +7658,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 54.333333333333336,
+        "buy_avg_24h": 54.72727272727273,
         "sell_avg_24h": 0
       },
       {
@@ -7691,7 +7691,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/EarlyMythicRune10.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 184.375,
+        "buy_avg_yesterday": 182.14285714285714,
         "sell_avg_yesterday": 75,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -7706,7 +7706,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 184.375,
+        "buy_avg_24h": 182.14285714285714,
         "sell_avg_24h": 75
       },
       {
@@ -7811,8 +7811,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/GameWarpRune1.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.9033333333333333,
-        "sell_avg_yesterday": 0.2416666666666667,
+        "buy_avg_yesterday": 0.94,
+        "sell_avg_yesterday": 0.24090909090909093,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 0.67,
@@ -7826,8 +7826,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.9033333333333333,
-        "sell_avg_24h": 0.2416666666666667
+        "buy_avg_24h": 0.94,
+        "sell_avg_24h": 0.24090909090909093
       },
       {
         "item_name": "雷尔德领主的春光符文",
@@ -8339,7 +8339,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Runes/NewRune17.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 6.166666666666667,
+        "buy_avg_yesterday": 6.090909090909091,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -8354,7 +8354,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 6.166666666666667,
+        "buy_avg_24h": 6.090909090909091,
         "sell_avg_24h": 0
       }
     ]
@@ -8440,7 +8440,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/RarityResistanceEssencePerfect.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 185.66666666666666,
+        "buy_avg_yesterday": 177.0909090909091,
         "sell_avg_yesterday": 2,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -8455,7 +8455,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 185.66666666666666,
+        "buy_avg_24h": 177.0909090909091,
         "sell_avg_24h": 2
       },
       {
@@ -8464,7 +8464,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ColdEssencePerfect.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 94.85166666666669,
+        "buy_avg_yesterday": 95.05727272727273,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -8479,7 +8479,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 94.85166666666669,
+        "buy_avg_24h": 95.05727272727273,
         "sell_avg_24h": 0
       },
       {
@@ -8536,7 +8536,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/DefencesEssencePerfect.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 32.333333333333336,
+        "buy_avg_yesterday": 33.54545454545455,
         "sell_avg_yesterday": 1,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -8551,7 +8551,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 32.333333333333336,
+        "buy_avg_24h": 33.54545454545455,
         "sell_avg_24h": 1
       },
       {
@@ -8560,7 +8560,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/ManaEssencePerfect.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 18.916666666666668,
+        "buy_avg_yesterday": 18.90909090909091,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -8575,7 +8575,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 18.916666666666668,
+        "buy_avg_24h": 18.90909090909091,
         "sell_avg_24h": 0
       },
       {
@@ -8656,7 +8656,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttributeEssencePerfect.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 8.803333333333333,
+        "buy_avg_yesterday": 8.785454545454543,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -8671,7 +8671,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 8.803333333333333,
+        "buy_avg_24h": 8.785454545454543,
         "sell_avg_24h": 0
       },
       {
@@ -8680,7 +8680,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AttackEssencePerfect.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 198.91666666666666,
+        "buy_avg_yesterday": 207.9090909090909,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -8695,7 +8695,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 198.91666666666666,
+        "buy_avg_24h": 207.9090909090909,
         "sell_avg_24h": 0
       },
       {
@@ -8752,7 +8752,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LightningEssencePerfect.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 83.41666666666667,
+        "buy_avg_yesterday": 80.0909090909091,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -8767,7 +8767,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 83.41666666666667,
+        "buy_avg_24h": 80.0909090909091,
         "sell_avg_24h": 0
       },
       {
@@ -8776,7 +8776,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/PhysicalEssencePerfect.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 39.75,
+        "buy_avg_yesterday": 39.72727272727273,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -8791,7 +8791,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 39.75,
+        "buy_avg_24h": 39.72727272727273,
         "sell_avg_24h": 0
       },
       {
@@ -8824,7 +8824,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/LifeEssencePerfect.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 24.416666666666668,
+        "buy_avg_yesterday": 24.363636363636363,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -8839,7 +8839,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 24.416666666666668,
+        "buy_avg_24h": 24.363636363636363,
         "sell_avg_24h": 0
       },
       {
@@ -8944,7 +8944,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterRarityResistanceEssence.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 38.25,
+        "buy_avg_yesterday": 39,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -8959,7 +8959,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 38.25,
+        "buy_avg_24h": 39,
         "sell_avg_24h": 0
       },
       {
@@ -8992,7 +8992,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAllyEssence.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 46.88833333333334,
+        "buy_avg_yesterday": 46.66181818181818,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -9007,7 +9007,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 46.88833333333334,
+        "buy_avg_24h": 46.66181818181818,
         "sell_avg_24h": 0
       },
       {
@@ -9040,7 +9040,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterCriticalEssence.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 22.45833333333333,
+        "buy_avg_yesterday": 22.186363636363634,
         "sell_avg_yesterday": 10,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -9055,7 +9055,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 22.45833333333333,
+        "buy_avg_24h": 22.186363636363634,
         "sell_avg_24h": 10
       },
       {
@@ -9088,7 +9088,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterSpeedEssence.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 11.333333333333334,
+        "buy_avg_yesterday": 11.545454545454545,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -9103,7 +9103,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 11.333333333333334,
+        "buy_avg_24h": 11.545454545454545,
         "sell_avg_24h": 0
       },
       {
@@ -9184,7 +9184,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterAttackEssence.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 4.916666666666667,
+        "buy_avg_yesterday": 4.909090909090909,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -9199,7 +9199,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 4.916666666666667,
+        "buy_avg_24h": 4.909090909090909,
         "sell_avg_24h": 0
       },
       {
@@ -9208,7 +9208,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterFireEssence.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 19.166666666666668,
+        "buy_avg_yesterday": 19.09090909090909,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -9223,7 +9223,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 19.166666666666668,
+        "buy_avg_24h": 19.09090909090909,
         "sell_avg_24h": 0
       },
       {
@@ -9232,7 +9232,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterColdResistanceEssence.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 37.083333333333336,
+        "buy_avg_yesterday": 36.90909090909091,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -9247,7 +9247,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 37.083333333333336,
+        "buy_avg_24h": 36.90909090909091,
         "sell_avg_24h": 0
       },
       {
@@ -9280,7 +9280,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterPhysicalEssence.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 59.5,
+        "buy_avg_yesterday": 59.54545454545455,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -9295,7 +9295,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 59.5,
+        "buy_avg_24h": 59.54545454545455,
         "sell_avg_24h": 0
       },
       {
@@ -9352,7 +9352,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/GreaterSpeedCasterEssence.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 9.083333333333334,
+        "buy_avg_yesterday": 9,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -9367,7 +9367,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 9.083333333333334,
+        "buy_avg_24h": 9,
         "sell_avg_24h": 0
       },
       {
@@ -9544,8 +9544,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CorruptedEssenceHysteria.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.9583333333333334,
-        "sell_avg_yesterday": 0.4583333333333333,
+        "buy_avg_yesterday": 0.9545454545454546,
+        "sell_avg_yesterday": 0.4636363636363637,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 1,
@@ -9559,8 +9559,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.9583333333333334,
-        "sell_avg_24h": 0.4583333333333333
+        "buy_avg_24h": 0.9545454545454546,
+        "sell_avg_24h": 0.4636363636363637
       },
       {
         "item_name": "深渊精华",
@@ -9568,8 +9568,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/AbyssalEssence.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 202.08333333333334,
-        "sell_avg_yesterday": 76.66666666666667,
+        "buy_avg_yesterday": 200.27272727272728,
+        "sell_avg_yesterday": 74.54545454545455,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 200,
@@ -9583,8 +9583,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 202.08333333333334,
-        "sell_avg_24h": 76.66666666666667
+        "buy_avg_24h": 200.27272727272728,
+        "sell_avg_24h": 74.54545454545455
       },
       {
         "item_name": "激战精华",
@@ -9760,7 +9760,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Essence/CorruptedEssenceDelirium.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 255.25,
+        "buy_avg_yesterday": 240.1818181818182,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -9775,7 +9775,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 255.25,
+        "buy_avg_24h": 240.1818181818182,
         "sell_avg_24h": 0
       },
       {
@@ -9885,7 +9885,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageUulNetol.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 696.0833333333334,
+        "buy_avg_yesterday": 708.5454545454545,
         "sell_avg_yesterday": 506,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -9900,7 +9900,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 696.0833333333334,
+        "buy_avg_24h": 708.5454545454545,
         "sell_avg_24h": 506
       },
       {
@@ -9933,8 +9933,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageUhtredLesser.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 151.91666666666666,
-        "sell_avg_yesterday": 112.58333333333333,
+        "buy_avg_yesterday": 151.1818181818182,
+        "sell_avg_yesterday": 112.9090909090909,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 120,
@@ -9948,8 +9948,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 151.91666666666666,
-        "sell_avg_24h": 112.58333333333333
+        "buy_avg_24h": 151.1818181818182,
+        "sell_avg_24h": 112.9090909090909
       },
       {
         "item_name": "乌崔德的占卜",
@@ -9957,8 +9957,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageUhtredGreater.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 89.25,
-        "sell_avg_yesterday": 42.416666666666664,
+        "buy_avg_yesterday": 87.81818181818181,
+        "sell_avg_yesterday": 43.59090909090909,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 90,
@@ -9972,8 +9972,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 89.25,
-        "sell_avg_24h": 42.416666666666664
+        "buy_avg_24h": 87.81818181818181,
+        "sell_avg_24h": 43.59090909090909
       },
       {
         "item_name": "乌崔德的星图",
@@ -9981,7 +9981,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/UhtredsConstellation.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 65,
+        "buy_avg_yesterday": 64.54545454545455,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -9996,7 +9996,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 65,
+        "buy_avg_24h": 64.54545454545455,
         "sell_avg_24h": 0
       },
       {
@@ -10005,8 +10005,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageUhtredStandard.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 9.083333333333334,
-        "sell_avg_yesterday": 5.5,
+        "buy_avg_yesterday": 9.090909090909092,
+        "sell_avg_yesterday": 5.363636363636363,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 10,
@@ -10020,8 +10020,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 9.083333333333334,
-        "sell_avg_24h": 5.5
+        "buy_avg_24h": 9.090909090909092,
+        "sell_avg_24h": 5.363636363636363
       },
       {
         "item_name": "仲裁官之握",
@@ -10053,7 +10053,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageArbiter.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 32.583333333333336,
+        "buy_avg_yesterday": 32.81818181818182,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -10068,7 +10068,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 32.583333333333336,
+        "buy_avg_24h": 32.81818181818182,
         "sell_avg_24h": 0
       },
       {
@@ -10125,7 +10125,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageEinhar.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 18.5,
+        "buy_avg_yesterday": 18.545454545454547,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -10140,7 +10140,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 18.5,
+        "buy_avg_24h": 18.545454545454547,
         "sell_avg_24h": 0
       },
       {
@@ -10221,7 +10221,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/CathasBrilliance.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 42.25,
+        "buy_avg_yesterday": 42.72727272727273,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -10236,7 +10236,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 42.25,
+        "buy_avg_24h": 42.72727272727273,
         "sell_avg_24h": 0
       },
       {
@@ -10245,7 +10245,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageArmourBreak.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 40.333333333333336,
+        "buy_avg_yesterday": 40.27272727272727,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -10260,7 +10260,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 40.333333333333336,
+        "buy_avg_24h": 40.27272727272727,
         "sell_avg_24h": 0
       },
       {
@@ -10293,7 +10293,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/AbyssKurgal.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 345.8333333333333,
+        "buy_avg_yesterday": 344.54545454545456,
         "sell_avg_yesterday": 1,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -10308,7 +10308,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 345.8333333333333,
+        "buy_avg_24h": 344.54545454545456,
         "sell_avg_24h": 1
       },
       {
@@ -10317,7 +10317,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/TangmazusThurible.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 291.6666666666667,
+        "buy_avg_yesterday": 300,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -10332,7 +10332,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 291.6666666666667,
+        "buy_avg_24h": 300,
         "sell_avg_24h": 0
       },
       {
@@ -10413,7 +10413,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageXibaqua.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 110.83333333333333,
+        "buy_avg_yesterday": 111.81818181818181,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -10428,7 +10428,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 110.83333333333333,
+        "buy_avg_24h": 111.81818181818181,
         "sell_avg_24h": 0
       },
       {
@@ -10437,7 +10437,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/WalkeroftheWilds.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 88.83333333333333,
+        "buy_avg_yesterday": 89.4659090909091,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -10452,7 +10452,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 88.83333333333333,
+        "buy_avg_24h": 89.4659090909091,
         "sell_avg_24h": 0
       },
       {
@@ -10461,8 +10461,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/MothersDeclaration.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 248.5,
-        "sell_avg_yesterday": 180,
+        "buy_avg_yesterday": 246.54545454545453,
+        "sell_avg_yesterday": 179.1818181818182,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 219,
@@ -10476,8 +10476,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 248.5,
-        "sell_avg_24h": 180
+        "buy_avg_24h": 246.54545454545453,
+        "sell_avg_24h": 179.1818181818182
       },
       {
         "item_name": "巴蒂尔的复仇",
@@ -10485,7 +10485,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/ShatteredFang.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.75,
+        "buy_avg_yesterday": 0.7272727272727273,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -10500,7 +10500,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.75,
+        "buy_avg_24h": 0.7272727272727273,
         "sell_avg_24h": 0
       },
       {
@@ -10509,7 +10509,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageMeatshield.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 2.9166666666666665,
+        "buy_avg_yesterday": 3.090909090909091,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -10524,7 +10524,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 2.9166666666666665,
+        "buy_avg_24h": 3.090909090909091,
         "sell_avg_24h": 0
       },
       {
@@ -10653,7 +10653,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageDaresso.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 3.4166666666666665,
+        "buy_avg_yesterday": 3.6363636363636362,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -10668,7 +10668,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 3.4166666666666665,
+        "buy_avg_24h": 3.6363636363636362,
         "sell_avg_24h": 0
       },
       {
@@ -10725,8 +10725,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageTul.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 195.25,
-        "sell_avg_yesterday": 116.75,
+        "buy_avg_yesterday": 196.63636363636363,
+        "sell_avg_yesterday": 117.54545454545455,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 199,
@@ -10740,8 +10740,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 195.25,
-        "sell_avg_24h": 116.75
+        "buy_avg_24h": 196.63636363636363,
+        "sell_avg_24h": 117.54545454545455
       },
       {
         "item_name": "托沃的雪崩",
@@ -10773,8 +10773,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/Rakiata.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 128.75,
-        "sell_avg_yesterday": 105.83333333333333,
+        "buy_avg_yesterday": 127.72727272727273,
+        "sell_avg_yesterday": 105.18181818181819,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 125,
@@ -10788,8 +10788,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 128.75,
-        "sell_avg_24h": 105.83333333333333
+        "buy_avg_24h": 127.72727272727273,
+        "sell_avg_24h": 105.18181818181819
       },
       {
         "item_name": "拉莎的突袭",
@@ -10821,7 +10821,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/KnightsFerocity.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 360,
+        "buy_avg_yesterday": 365.45454545454544,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -10836,7 +10836,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 360,
+        "buy_avg_24h": 365.45454545454544,
         "sell_avg_24h": 0
       },
       {
@@ -10869,8 +10869,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/Garukhan.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 356.3333333333333,
-        "sell_avg_yesterday": 283,
+        "buy_avg_yesterday": 356.90909090909093,
+        "sell_avg_yesterday": 281,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 348,
@@ -10884,8 +10884,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 356.3333333333333,
-        "sell_avg_24h": 283
+        "buy_avg_24h": 356.90909090909093,
+        "sell_avg_24h": 281
       },
       {
         "item_name": "梅德维德的砍伐",
@@ -10917,8 +10917,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/OlrothsConviction.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 64.83333333333333,
-        "sell_avg_yesterday": 13.666666666666666,
+        "buy_avg_yesterday": 64.36363636363636,
+        "sell_avg_yesterday": 13.090909090909092,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 58,
@@ -10932,8 +10932,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 64.83333333333333,
-        "sell_avg_24h": 13.666666666666666
+        "buy_avg_24h": 64.36363636363636,
+        "sell_avg_24h": 13.090909090909092
       },
       {
         "item_name": "欧罗什的傲慢",
@@ -10989,7 +10989,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageAhnChisel.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 52.083333333333336,
+        "buy_avg_yesterday": 52.27272727272727,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11004,7 +11004,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 52.083333333333336,
+        "buy_avg_24h": 52.27272727272727,
         "sell_avg_24h": 0
       },
       {
@@ -11013,8 +11013,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/VoranasSiege.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 34,
-        "sell_avg_yesterday": 6.416666666666667,
+        "buy_avg_yesterday": 33,
+        "sell_avg_yesterday": 6.545454545454546,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 20,
@@ -11028,8 +11028,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 34,
-        "sell_avg_24h": 6.416666666666667
+        "buy_avg_24h": 33,
+        "sell_avg_24h": 6.545454545454546
       },
       {
         "item_name": "泽佛伊的恶名",
@@ -11061,7 +11061,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/Hayoxi.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 666.2525,
+        "buy_avg_yesterday": 666.4314285714287,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11076,7 +11076,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 666.2525,
+        "buy_avg_24h": 666.4314285714287,
         "sell_avg_24h": 0
       },
       {
@@ -11085,8 +11085,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/SeraphsHeart.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 114.75,
-        "sell_avg_yesterday": 87.08333333333333,
+        "buy_avg_yesterday": 114.54545454545455,
+        "sell_avg_yesterday": 79.63636363636364,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 98,
@@ -11100,8 +11100,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 114.75,
-        "sell_avg_24h": 87.08333333333333
+        "buy_avg_24h": 114.54545454545455,
+        "sell_avg_24h": 79.63636363636364
       },
       {
         "item_name": "特克罗的复仇",
@@ -11109,7 +11109,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageTecrod.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 7.708333333333333,
+        "buy_avg_yesterday": 7.681818181818182,
         "sell_avg_yesterday": 4,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11124,7 +11124,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 7.708333333333333,
+        "buy_avg_24h": 7.681818181818182,
         "sell_avg_24h": 4
       },
       {
@@ -11133,8 +11133,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/Rigwald.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 230.83333333333334,
-        "sell_avg_yesterday": 176.33333333333334,
+        "buy_avg_yesterday": 233.63636363636363,
+        "sell_avg_yesterday": 176,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 216,
@@ -11148,8 +11148,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 230.83333333333334,
-        "sell_avg_24h": 176.33333333333334
+        "buy_avg_24h": 233.63636363636363,
+        "sell_avg_24h": 176
       },
       {
         "item_name": "瓜铁雷兹的消融",
@@ -11205,7 +11205,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageMercy.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 23.166666666666668,
+        "buy_avg_yesterday": 24.181818181818183,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11220,7 +11220,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 23.166666666666668,
+        "buy_avg_24h": 24.181818181818183,
         "sell_avg_24h": 0
       },
       {
@@ -11229,8 +11229,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageXoph.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 10.75,
-        "sell_avg_yesterday": 4.416666666666667,
+        "buy_avg_yesterday": 10.818181818181818,
+        "sell_avg_yesterday": 4.454545454545454,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 15,
@@ -11244,8 +11244,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 10.75,
-        "sell_avg_24h": 4.416666666666667
+        "buy_avg_24h": 10.818181818181818,
+        "sell_avg_24h": 4.454545454545454
       },
       {
         "item_name": "罗米拉的报复",
@@ -11253,7 +11253,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageRomira.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 19.916666666666668,
+        "buy_avg_yesterday": 19.90909090909091,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11268,7 +11268,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 19.916666666666668,
+        "buy_avg_24h": 19.90909090909091,
         "sell_avg_24h": 0
       },
       {
@@ -11301,8 +11301,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageEsh.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 88.16666666666667,
-        "sell_avg_yesterday": 46.583333333333336,
+        "buy_avg_yesterday": 87.0909090909091,
+        "sell_avg_yesterday": 46.72727272727273,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 68,
@@ -11316,8 +11316,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 88.16666666666667,
-        "sell_avg_24h": 46.583333333333336
+        "buy_avg_24h": 87.0909090909091,
+        "sell_avg_24h": 46.72727272727273
       },
       {
         "item_name": "艾许的骁勇",
@@ -11349,7 +11349,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/MorrigansRefuge.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 5.833333333333333,
+        "buy_avg_yesterday": 5.909090909090909,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11364,7 +11364,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 5.833333333333333,
+        "buy_avg_24h": 5.909090909090909,
         "sell_avg_24h": 0
       },
       {
@@ -11397,7 +11397,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageVilenta.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 86.66666666666667,
+        "buy_avg_yesterday": 85.45454545454545,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11412,7 +11412,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 86.66666666666667,
+        "buy_avg_24h": 85.45454545454545,
         "sell_avg_24h": 0
       },
       {
@@ -11421,8 +11421,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/BreachlordsRemorse.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 82.58333333333333,
-        "sell_avg_yesterday": 9,
+        "buy_avg_yesterday": 84.63636363636364,
+        "sell_avg_yesterday": 8,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 93,
@@ -11436,8 +11436,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 82.58333333333333,
-        "sell_avg_24h": 9
+        "buy_avg_24h": 84.63636363636364,
+        "sell_avg_24h": 8
       },
       {
         "item_name": "裂隙领主的融合体",
@@ -11541,8 +11541,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/Dialla.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 68.16666666666667,
-        "sell_avg_yesterday": 50.083333333333336,
+        "buy_avg_yesterday": 68,
+        "sell_avg_yesterday": 49.90909090909091,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 69,
@@ -11556,8 +11556,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 68.16666666666667,
-        "sell_avg_24h": 50.083333333333336
+        "buy_avg_24h": 68,
+        "sell_avg_24h": 49.90909090909091
       },
       {
         "item_name": "阿兹里的圣礼",
@@ -11565,8 +11565,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/AtziriCommunion.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 329.0833333333333,
-        "sell_avg_yesterday": 306.9166666666667,
+        "buy_avg_yesterday": 328.90909090909093,
+        "sell_avg_yesterday": 307.09090909090907,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 330,
@@ -11580,8 +11580,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 329.0833333333333,
-        "sell_avg_24h": 306.9166666666667
+        "buy_avg_24h": 328.90909090909093,
+        "sell_avg_24h": 307.09090909090907
       },
       {
         "item_name": "阿兹里的焦躁",
@@ -11637,7 +11637,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageLifetap.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 100.08333333333333,
+        "buy_avg_yesterday": 100.0909090909091,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11652,7 +11652,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 100.08333333333333,
+        "buy_avg_24h": 100.0909090909091,
         "sell_avg_24h": 0
       },
       {
@@ -11661,7 +11661,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/AmmoConservation.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 17.083333333333332,
+        "buy_avg_yesterday": 17.727272727272727,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11676,7 +11676,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 17.083333333333332,
+        "buy_avg_24h": 17.727272727272727,
         "sell_avg_24h": 0
       },
       {
@@ -11685,7 +11685,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/LineageArakaali.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.7766666666666667,
+        "buy_avg_yesterday": 0.7563636363636363,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11700,7 +11700,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.7766666666666667,
+        "buy_avg_24h": 0.7563636363636363,
         "sell_avg_24h": 0
       },
       {
@@ -11762,7 +11762,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/IdoloKraityn.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 146.66666666666666,
+        "buy_avg_yesterday": 143.63636363636363,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11777,7 +11777,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 146.66666666666666,
+        "buy_avg_24h": 143.63636363636363,
         "sell_avg_24h": 0
       },
       {
@@ -11786,7 +11786,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableOx.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 75.23333333333333,
+        "buy_avg_yesterday": 76.16363636363636,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11801,7 +11801,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 75.23333333333333,
+        "buy_avg_24h": 76.16363636363636,
         "sell_avg_24h": 0
       },
       {
@@ -11858,7 +11858,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableBear.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 7.078333333333333,
+        "buy_avg_yesterday": 6.994545454545454,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11873,7 +11873,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 7.078333333333333,
+        "buy_avg_24h": 6.994545454545454,
         "sell_avg_24h": 0
       },
       {
@@ -11882,7 +11882,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableWolf.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 254.08333333333334,
+        "buy_avg_yesterday": 250,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11897,7 +11897,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 254.08333333333334,
+        "buy_avg_24h": 250,
         "sell_avg_24h": 0
       },
       {
@@ -11906,7 +11906,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableMonkeySpecial.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 29.583333333333332,
+        "buy_avg_yesterday": 30.90909090909091,
         "sell_avg_yesterday": 16,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11921,7 +11921,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 29.583333333333332,
+        "buy_avg_24h": 30.90909090909091,
         "sell_avg_24h": 16
       },
       {
@@ -11978,7 +11978,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/RitualCorruptedIdol2.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 59.666666666666664,
+        "buy_avg_yesterday": 59.63636363636363,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -11993,7 +11993,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 59.666666666666664,
+        "buy_avg_24h": 59.63636363636363,
         "sell_avg_24h": 0
       },
       {
@@ -12002,7 +12002,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableSnake.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 44.583333333333336,
+        "buy_avg_yesterday": 45,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12017,7 +12017,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 44.583333333333336,
+        "buy_avg_24h": 45,
         "sell_avg_24h": 0
       },
       {
@@ -12033,8 +12033,8 @@
         "latest_buy1": 150,
         "latest_sell1": 0,
         "latest_datetime": "2026-11-28 13:00:00",
-        "prev_buy1": 150,
-        "prev_buy1_datetime": "2026-11-28 12:00:00",
+        "prev_buy1": 0,
+        "prev_buy1_datetime": "",
         "error": false,
         "error_info": "",
         "currency_unit": "e",
@@ -12074,7 +12074,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableCat.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 18.195000000000004,
+        "buy_avg_yesterday": 18.212727272727275,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12089,7 +12089,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 18.195000000000004,
+        "buy_avg_24h": 18.212727272727275,
         "sell_avg_24h": 0
       },
       {
@@ -12098,7 +12098,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableMonkey.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 114.16666666666667,
+        "buy_avg_yesterday": 116.54545454545455,
         "sell_avg_yesterday": 10,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12113,7 +12113,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 114.16666666666667,
+        "buy_avg_24h": 116.54545454545455,
         "sell_avg_24h": 10
       },
       {
@@ -12122,8 +12122,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableFox.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 3.5833333333333335,
-        "sell_avg_yesterday": 1.1666666666666667,
+        "buy_avg_yesterday": 3.6363636363636362,
+        "sell_avg_yesterday": 1.1818181818181819,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 2,
@@ -12137,8 +12137,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 3.5833333333333335,
-        "sell_avg_24h": 1.1666666666666667
+        "buy_avg_24h": 3.6363636363636362,
+        "sell_avg_24h": 1.1818181818181819
       },
       {
         "item_name": "狡兔雕像",
@@ -12146,7 +12146,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableRabbit.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 150.83333333333334,
+        "buy_avg_yesterday": 150.9090909090909,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12161,7 +12161,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 150.83333333333334,
+        "buy_avg_24h": 150.9090909090909,
         "sell_avg_24h": 0
       },
       {
@@ -12242,7 +12242,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableCatSpecial.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 124.58333333333333,
+        "buy_avg_yesterday": 117.72727272727273,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12257,7 +12257,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 124.58333333333333,
+        "buy_avg_24h": 117.72727272727273,
         "sell_avg_24h": 0
       },
       {
@@ -12266,7 +12266,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/IdolofEramir.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 132.58333333333334,
+        "buy_avg_yesterday": 131,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12281,7 +12281,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 132.58333333333334,
+        "buy_avg_24h": 131,
         "sell_avg_24h": 0
       },
       {
@@ -12290,7 +12290,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableWolfSpecial.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 2.3333333333333335,
+        "buy_avg_yesterday": 2.3636363636363638,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12305,7 +12305,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 2.3333333333333335,
+        "buy_avg_24h": 2.3636363636363638,
         "sell_avg_24h": 0
       },
       {
@@ -12314,7 +12314,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/RitualCorruptedIdol1.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 73.75,
+        "buy_avg_yesterday": 73.63636363636364,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12329,7 +12329,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 73.75,
+        "buy_avg_24h": 73.63636363636364,
         "sell_avg_24h": 0
       },
       {
@@ -12338,7 +12338,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableBoar.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 9.721666666666666,
+        "buy_avg_yesterday": 9.696363636363635,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12353,7 +12353,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 9.721666666666666,
+        "buy_avg_24h": 9.696363636363635,
         "sell_avg_24h": 0
       },
       {
@@ -12386,7 +12386,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableStag.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 95.83333333333333,
+        "buy_avg_yesterday": 95.45454545454545,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12401,7 +12401,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 95.83333333333333,
+        "buy_avg_24h": 95.45454545454545,
         "sell_avg_24h": 0
       },
       {
@@ -12434,8 +12434,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Ritual/RitualMajesticBeasts.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 627.5,
-        "sell_avg_yesterday": 310.0833333333333,
+        "buy_avg_yesterday": 626.4545454545455,
+        "sell_avg_yesterday": 309.1818181818182,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 637,
@@ -12449,8 +12449,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 627.5,
-        "sell_avg_24h": 310.0833333333333
+        "buy_avg_24h": 626.4545454545455,
+        "sell_avg_24h": 309.1818181818182
       },
       {
         "item_name": "雕琢祸心",
@@ -12506,7 +12506,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableHawk.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 125.75,
+        "buy_avg_yesterday": 128,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12521,7 +12521,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 125.75,
+        "buy_avg_24h": 128,
         "sell_avg_24h": 0
       }
     ]
@@ -12535,8 +12535,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/SpecialExpeditionPage4.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 1.5508333333333333,
-        "sell_avg_yesterday": 0.7777777777777778,
+        "buy_avg_yesterday": 1.5399999999999998,
+        "sell_avg_yesterday": 0.8125,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 1,
@@ -12550,8 +12550,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 1.5508333333333333,
-        "sell_avg_24h": 0.7777777777777778
+        "buy_avg_24h": 1.5399999999999998,
+        "sell_avg_24h": 0.8125
       },
       {
         "item_name": "互换预兆",
@@ -12559,8 +12559,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenSellVendorRandomise.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 273.1666666666667,
-        "sell_avg_yesterday": 89.25,
+        "buy_avg_yesterday": 288.90909090909093,
+        "sell_avg_yesterday": 89.36363636363636,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 300,
@@ -12574,8 +12574,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 273.1666666666667,
-        "sell_avg_24h": 89.25
+        "buy_avg_24h": 288.90909090909093,
+        "sell_avg_24h": 89.36363636363636
       },
       {
         "item_name": "催化崇高预兆",
@@ -12583,7 +12583,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnExaltConsumeQuality.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 104.16666666666667,
+        "buy_avg_yesterday": 103.63636363636364,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12598,7 +12598,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 104.16666666666667,
+        "buy_avg_24h": 103.63636363636364,
         "sell_avg_24h": 0
       },
       {
@@ -12607,8 +12607,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAnnulRemoveAbyssMod.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 8.166666666666666,
-        "sell_avg_yesterday": 7.521666666666667,
+        "buy_avg_yesterday": 8.181818181818182,
+        "sell_avg_yesterday": 7.612727272727273,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 8.25,
@@ -12622,8 +12622,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 8.166666666666666,
-        "sell_avg_24h": 7.521666666666667
+        "buy_avg_24h": 8.181818181818182,
+        "sell_avg_24h": 7.612727272727273
       },
       {
         "item_name": "右旋剥离预兆",
@@ -12631,8 +12631,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens3Purple.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 13.875,
-        "sell_avg_yesterday": 11,
+        "buy_avg_yesterday": 13.772727272727273,
+        "sell_avg_yesterday": 11.136363636363637,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 14,
@@ -12646,8 +12646,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 13.875,
-        "sell_avg_24h": 11
+        "buy_avg_24h": 13.772727272727273,
+        "sell_avg_24h": 11.136363636363637
       },
       {
         "item_name": "右旋崇高预兆",
@@ -12655,7 +12655,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens3Yellow.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 26.649999999999995,
+        "buy_avg_yesterday": 26.436363636363634,
         "sell_avg_yesterday": 10.5,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12670,7 +12670,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 26.649999999999995,
+        "buy_avg_24h": 26.436363636363634,
         "sell_avg_24h": 10.5
       },
       {
@@ -12679,7 +12679,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAbyssAddSuffixes.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 39.73333333333333,
+        "buy_avg_yesterday": 40.709090909090904,
         "sell_avg_yesterday": 0.05000000000000001,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12694,7 +12694,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 39.73333333333333,
+        "buy_avg_24h": 40.709090909090904,
         "sell_avg_24h": 0.05000000000000001
       },
       {
@@ -12703,8 +12703,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens3Dark.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 15.916666666666666,
-        "sell_avg_yesterday": 12.5,
+        "buy_avg_yesterday": 16.181818181818183,
+        "sell_avg_yesterday": 12.545454545454545,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 16,
@@ -12718,8 +12718,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 15.916666666666666,
-        "sell_avg_24h": 12.5
+        "buy_avg_24h": 16.181818181818183,
+        "sell_avg_24h": 12.545454545454545
       },
       {
         "item_name": "右旋结晶预兆",
@@ -12727,8 +12727,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnPerfectEssenceSuffix.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.9141666666666666,
-        "sell_avg_yesterday": 0.17999999999999997,
+        "buy_avg_yesterday": 0.8399999999999999,
+        "sell_avg_yesterday": 0.18090909090909088,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 1,
@@ -12742,8 +12742,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.9141666666666666,
-        "sell_avg_24h": 0.17999999999999997
+        "buy_avg_24h": 0.8399999999999999,
+        "sell_avg_24h": 0.18090909090909088
       },
       {
         "item_name": "增援预兆",
@@ -12751,7 +12751,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens4Purple.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 97.58333333333333,
+        "buy_avg_yesterday": 97.36363636363636,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12766,7 +12766,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 97.58333333333333,
+        "buy_avg_24h": 97.36363636363636,
         "sell_avg_24h": 0
       },
       {
@@ -12775,7 +12775,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens2Blue.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 107.16666666666667,
+        "buy_avg_yesterday": 102.36363636363636,
         "sell_avg_yesterday": 0.09999999999999999,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12790,7 +12790,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 107.16666666666667,
+        "buy_avg_24h": 102.36363636363636,
         "sell_avg_24h": 0.09999999999999999
       },
       {
@@ -12799,7 +12799,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/SpecialExpeditionPage5.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 251.66666666666666,
+        "buy_avg_yesterday": 251.8181818181818,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12814,7 +12814,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 251.66666666666666,
+        "buy_avg_24h": 251.8181818181818,
         "sell_avg_24h": 0
       },
       {
@@ -12823,8 +12823,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens2Purple.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 18.076666666666668,
-        "sell_avg_yesterday": 14.583333333333334,
+        "buy_avg_yesterday": 18.083636363636366,
+        "sell_avg_yesterday": 14.545454545454545,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 17.5,
@@ -12838,8 +12838,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 18.076666666666668,
-        "sell_avg_24h": 14.583333333333334
+        "buy_avg_24h": 18.083636363636366,
+        "sell_avg_24h": 14.545454545454545
       },
       {
         "item_name": "左旋崇高预兆",
@@ -12847,7 +12847,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens2Yellow.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 104.94166666666668,
+        "buy_avg_yesterday": 102.66363636363639,
         "sell_avg_yesterday": 5,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12862,7 +12862,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 104.94166666666668,
+        "buy_avg_24h": 102.66363636363639,
         "sell_avg_24h": 5
       },
       {
@@ -12871,7 +12871,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAbyssAddPrefixes.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 18.776666666666667,
+        "buy_avg_yesterday": 18.30181818181818,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12886,7 +12886,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 18.776666666666667,
+        "buy_avg_24h": 18.30181818181818,
         "sell_avg_24h": 0
       },
       {
@@ -12895,8 +12895,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens2Dark.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 13.875,
-        "sell_avg_yesterday": 11.75,
+        "buy_avg_yesterday": 13.909090909090908,
+        "sell_avg_yesterday": 11.909090909090908,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 13.5,
@@ -12910,8 +12910,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 13.875,
-        "sell_avg_24h": 11.75
+        "buy_avg_24h": 13.909090909090908,
+        "sell_avg_24h": 11.909090909090908
       },
       {
         "item_name": "左旋结晶预兆",
@@ -12919,7 +12919,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnPerfectEssencePrefix.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 816.6666666666666,
+        "buy_avg_yesterday": 818.1818181818181,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12934,7 +12934,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 816.6666666666666,
+        "buy_avg_24h": 818.1818181818181,
         "sell_avg_24h": 0
       },
       {
@@ -12943,8 +12943,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens1Yellow.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 45.99583333333334,
-        "sell_avg_yesterday": 0.7150000000000001,
+        "buy_avg_yesterday": 42.17727272727273,
+        "sell_avg_yesterday": 0.33,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 19,
@@ -12958,8 +12958,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 45.99583333333334,
-        "sell_avg_24h": 0.7150000000000001
+        "buy_avg_24h": 42.17727272727273,
+        "sell_avg_24h": 0.33
       },
       {
         "item_name": "强运预兆",
@@ -12967,7 +12967,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenGambleNoGoldCost.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 9.1625,
+        "buy_avg_yesterday": 9.086363636363636,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -12982,7 +12982,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 9.1625,
+        "buy_avg_24h": 9.086363636363636,
         "sell_avg_24h": 0
       },
       {
@@ -13015,7 +13015,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens4Blue.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 102.5,
+        "buy_avg_yesterday": 102.72727272727273,
         "sell_avg_yesterday": 10,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -13030,7 +13030,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 102.5,
+        "buy_avg_24h": 102.72727272727273,
         "sell_avg_24h": 10
       },
       {
@@ -13039,8 +13039,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnChanceNotDestroy.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 9.208333333333334,
-        "sell_avg_yesterday": 4.666666666666667,
+        "buy_avg_yesterday": 9.227272727272727,
+        "sell_avg_yesterday": 4.636363636363637,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 9,
@@ -13054,8 +13054,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 9.208333333333334,
-        "sell_avg_24h": 4.666666666666667
+        "buy_avg_24h": 9.227272727272727,
+        "sell_avg_24h": 4.636363636363637
       },
       {
         "item_name": "梅德维德之传说",
@@ -13063,7 +13063,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/SpecialExpeditionPage3.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 5.916666666666667,
+        "buy_avg_yesterday": 6,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -13078,7 +13078,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 5.916666666666667,
+        "buy_avg_24h": 6,
         "sell_avg_24h": 0
       },
       {
@@ -13088,11 +13088,11 @@
         "buy_avg": 0,
         "sell_avg": 0,
         "buy_avg_yesterday": 1700,
-        "sell_avg_yesterday": 71.33333333333333,
+        "sell_avg_yesterday": 71.64772727272727,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 1700,
-        "latest_sell1": 71,
+        "latest_sell1": 71.875,
         "latest_datetime": "2026-11-28 23:00:00",
         "prev_buy1": 1700,
         "prev_buy1_datetime": "2026-11-28 22:00:00",
@@ -13103,7 +13103,7 @@
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
         "buy_avg_24h": 1700,
-        "sell_avg_24h": 71.33333333333333
+        "sell_avg_24h": 71.64772727272727
       },
       {
         "item_name": "沃拉娜之传说",
@@ -13111,7 +13111,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Expedition2/SpecialExpeditionPage2.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 3,
+        "buy_avg_yesterday": 3.090909090909091,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -13126,7 +13126,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 3,
+        "buy_avg_24h": 3.090909090909091,
         "sell_avg_24h": 0
       },
       {
@@ -13135,8 +13135,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens1Dark.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 8.736666666666666,
-        "sell_avg_yesterday": 7.4558333333333335,
+        "buy_avg_yesterday": 8.803636363636365,
+        "sell_avg_yesterday": 7.42340909090909,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 8,
@@ -13150,8 +13150,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 8.736666666666666,
-        "sell_avg_24h": 7.4558333333333335
+        "buy_avg_24h": 8.803636363636365,
+        "sell_avg_24h": 7.42340909090909
       },
       {
         "item_name": "深渊回响预兆",
@@ -13159,8 +13159,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAbyssRerollOptions.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 106.25,
-        "sell_avg_yesterday": 16.25,
+        "buy_avg_yesterday": 102.36363636363636,
+        "sell_avg_yesterday": 16.428571428571427,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 20,
@@ -13174,8 +13174,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 106.25,
-        "sell_avg_24h": 16.25
+        "buy_avg_24h": 102.36363636363636,
+        "sell_avg_24h": 16.428571428571427
       },
       {
         "item_name": "混沌怪物预兆",
@@ -13183,7 +13183,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnChaosMapItemQuantity.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 708.3333333333334,
+        "buy_avg_yesterday": 681.8181818181819,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -13198,7 +13198,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 708.3333333333334,
+        "buy_avg_24h": 681.8181818181819,
         "sell_avg_24h": 0
       },
       {
@@ -13207,7 +13207,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnChaosMapMonsterEffectiveness.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 7.674999999999997,
+        "buy_avg_yesterday": 27.772727272727277,
         "sell_avg_yesterday": 5.1000000000000005,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -13222,7 +13222,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 7.674999999999997,
+        "buy_avg_24h": 27.772727272727277,
         "sell_avg_24h": 5.1000000000000005
       },
       {
@@ -13231,8 +13231,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnChaosMapPackSize.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 1079.1666666666667,
-        "sell_avg_yesterday": 316.6666666666667,
+        "buy_avg_yesterday": 1079.5454545454545,
+        "sell_avg_yesterday": 313.6363636363636,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 1000,
@@ -13246,8 +13246,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 1079.1666666666667,
-        "sell_avg_24h": 316.6666666666667
+        "buy_avg_24h": 1079.5454545454545,
+        "sell_avg_24h": 313.6363636363636
       },
       {
         "item_name": "混沌稀有预兆",
@@ -13255,8 +13255,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnChaosMapItemRarity.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 825.5,
-        "sell_avg_yesterday": 586.6666666666666,
+        "buy_avg_yesterday": 820.7272727272727,
+        "sell_avg_yesterday": 607.2727272727273,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 879,
@@ -13270,8 +13270,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 825.5,
-        "sell_avg_24h": 586.6666666666666
+        "buy_avg_24h": 820.7272727272727,
+        "sell_avg_24h": 607.2727272727273
       },
       {
         "item_name": "狩猎预兆",
@@ -13327,8 +13327,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnDivineSanctify.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 612.0833333333334,
-        "sell_avg_yesterday": 172,
+        "buy_avg_yesterday": 554.0909090909091,
+        "sell_avg_yesterday": 173.75,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 150,
@@ -13342,8 +13342,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 612.0833333333334,
-        "sell_avg_24h": 172
+        "buy_avg_24h": 554.0909090909091,
+        "sell_avg_24h": 173.75
       },
       {
         "item_name": "秘密暗格预兆",
@@ -13351,7 +13351,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens4Dark.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 141.58333333333334,
+        "buy_avg_yesterday": 139.9090909090909,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -13366,7 +13366,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 141.58333333333334,
+        "buy_avg_24h": 139.9090909090909,
         "sell_avg_24h": 0
       },
       {
@@ -13375,7 +13375,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAbyssVeilAllAndCorrupt.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 2.8466666666666662,
+        "buy_avg_yesterday": 2.9236363636363634,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -13390,7 +13390,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 2.8466666666666662,
+        "buy_avg_24h": 2.9236363636363634,
         "sell_avg_24h": 0
       },
       {
@@ -13399,7 +13399,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAbyssGuarenteedLichTypeMod1.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.5383333333333333,
+        "buy_avg_yesterday": 0.5,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -13414,7 +13414,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.5383333333333333,
+        "buy_avg_24h": 0.5,
         "sell_avg_24h": 0
       },
       {
@@ -13423,8 +13423,8 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/VoodooOmens2Dark.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 358.3333333333333,
-        "sell_avg_yesterday": 25.454545454545453,
+        "buy_avg_yesterday": 350,
+        "sell_avg_yesterday": 25.5,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 500,
@@ -13438,8 +13438,8 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 358.3333333333333,
-        "sell_avg_24h": 25.454545454545453
+        "buy_avg_24h": 350,
+        "sell_avg_24h": 25.5
       },
       {
         "item_name": "远古预兆",
@@ -13447,7 +13447,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnChanceAncientOrb.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 9.697142857142856,
+        "buy_avg_yesterday": 9.646666666666667,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -13462,7 +13462,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 9.697142857142856,
+        "buy_avg_24h": 9.646666666666667,
         "sell_avg_24h": 0
       },
       {
@@ -13471,7 +13471,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAbyssGuarenteedLichTypeMod2.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.12416666666666665,
+        "buy_avg_yesterday": 0.12636363636363637,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -13486,7 +13486,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.12416666666666665,
+        "buy_avg_24h": 0.12636363636363637,
         "sell_avg_24h": 0
       },
       {
@@ -13495,7 +13495,7 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAbyssGuarenteedLichTypeMod3.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 0.565,
+        "buy_avg_yesterday": 0.5545454545454546,
         "sell_avg_yesterday": 0,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
@@ -13510,7 +13510,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 0.565,
+        "buy_avg_24h": 0.5545454545454546,
         "sell_avg_24h": 0
       }
     ]
