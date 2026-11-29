@@ -118,10 +118,16 @@ def open_when_ready(host: str, port: int, timeout: float = 30.0) -> None:
 
 
 def main() -> int:
+    r2_info = (
+        f"R2 归档 : 已启用（bucket: {config.R2_BUCKET}）"
+        if config.R2_ENABLED
+        else "R2 归档 : 未配置（仅同步 GitHub data 分支）"
+    )
     banner = f"""
 ============================================================
   PoE2 通货价格看板  →  http://{config.HOST}:{config.PORT}
-  数据来源 : GitHub Actions 定时抓取，本地同步仓库数据（不直接抓 API）
+  数据来源 : GitHub Actions 定时抓取（data 分支）+ R2 历史归档
+  {r2_info}
   仓库同步 : {'启动时拉取 + 每 ' + str(config.REPO_SYNC_INTERVAL_HOURS) + ' 小时' if config.SYNC_REPO_ON_STARTUP else '启动时不拉取（仅定时同步）'}
   数据库   : {config.DB_PATH}
   停止服务 : Ctrl + C

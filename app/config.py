@@ -1,4 +1,4 @@
-"""全局配置：数据源、路径、抓取间隔。"""
+"""全局配置：数据源、路径、抓取间隔、R2 存储。"""
 from __future__ import annotations
 
 import os
@@ -6,6 +6,35 @@ from pathlib import Path
 
 # ---------------------------------------------------------------- 路径
 BASE_DIR = Path(__file__).resolve().parent.parent
+
+# ---------------------------------------------------------------- .env 加载
+
+def _load_dotenv() -> None:
+    """轻量级 .env 文件加载（不依赖 python-dotenv）。
+
+    读取项目根目录下的 .env 文件，将 KEY=VALUE 写入 os.environ（不覆盖已有值）。
+    """
+    env_file = BASE_DIR / ".env"
+    if not env_file.exists():
+        return
+    try:
+        for line in env_file.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            if "=" not in line:
+                continue
+            key, _, value = line.partition("=")
+            key = key.strip()
+            value = value.strip().strip('"').strip("'")
+            # 不覆盖系统已有的环境变量
+            if key and key not in os.environ:
+                os.environ[key] = value
+    except OSError:
+        pass
+
+
+_load_dotenv()
 
 DATA_DIR = BASE_DIR / "data"
 SNAPSHOT_DIR = DATA_DIR / "snapshots"
@@ -28,7 +57,21 @@ CUSTOM_ITEMS = DATA_DIR / "custom_items.json"
 LOG_DIR = DATA_DIR / "logs"
 LOG_FILE = LOG_DIR / "app.log"
 
-for _d in (DATA_DIR, SNAPSHOT_DIR, LOG_DIR):
+# ---------------------------------------------------------------- Cloudflare R2 存储
+#: R2 配置（本地密钥通过 .env 或系统环境变量注入）
+R2_ACCOUNT_ID = os.getenv("POE2_R2_ACCOUNT_ID", "")
+R2_ACCESS_KEY_ID = os.getenv("POE2_R2_ACCESS_KEY_ID", "")
+R2_SECRET_ACCESS_KEY = os.getenv("POE2_R2_SECRET_ACCESS_KEY", "")
+R2_BUCKET = os.getenv("POE2_R2_BUCKET", "poe2-currency")
+R2_PREFIX = os.getenv("POE2_R2_PREFIX", "archives/")
+#: R2 是否可用（三项必填齐全才启用）
+R2_ENABLED = bool(R2_ACCOUNT_ID and R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY)
+#: 本地归档 zip 存放目录
+R2_ARCHIVE_DIR = DATA_DIR / "archives"
+#: R2 同步状态文件（记录已下载归档，防重复）
+R2_STATUS_FILE = DATA_DIR / "r2_status.json"
+
+for _d in (DATA_DIR, SNAPSHOT_DIR, LOG_DIR, R2_ARCHIVE_DIR):
     _d.mkdir(parents=True, exist_ok=True)
 
 # ---------------------------------------------------------------- 数据源
@@ -48,8 +91,8 @@ USER_AGENT = (
 REPO_SYNC_INTERVAL_HOURS = float(os.getenv("POE2_REPO_SYNC_INTERVAL_HOURS", "1"))
 #: 启动时从 GitHub 仓库拉取 Actions 定时抓取的最新数据（两种启动方式均生效）
 SYNC_REPO_ON_STARTUP = os.getenv("POE2_SYNC_REPO_ON_STARTUP", "1") not in ("0", "false", "False")
-#: 仓库分支（默认 main，可用环境变量覆盖）
-REPO_BRANCH = os.getenv("POE2_REPO_BRANCH", "main")
+#: 数据分支（Actions 每小时把抓取结果提交到该分支，默认 data）
+REPO_BRANCH = os.getenv("POE2_REPO_BRANCH", "data")
 #: 定时/手动同步时，是否通过 GitHub API 列出仓库 data/snapshots/ 并增量回填
 #: 本地库缺失的历史快照（关闭后只同步根目录最新一份 summary.json）
 REPO_SYNC_HISTORY = os.getenv("POE2_REPO_SYNC_HISTORY", "1") not in ("0", "false", "False")
@@ -78,5 +121,5 @@ HISTORY_WINDOWS = {"24h": 24, "7d": 168, "30d": 720, "all": 24 * 365}
 
 
 def ensure_dirs() -> None:
-    for _d in (DATA_DIR, SNAPSHOT_DIR, LOG_DIR):
+    for _d in (DATA_DIR, SNAPSHOT_DIR, LOG_DIR, R2_ARCHIVE_DIR):
         _d.mkdir(parents=True, exist_ok=True)
