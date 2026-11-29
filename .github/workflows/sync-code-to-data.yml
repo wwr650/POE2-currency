@@ -1,0 +1,56 @@
+name: Sync code to data branch
+
+# 当 main 分支有代码推送时，自动同步代码文件到 data 分支。
+# 这样 data 分支始终保持最新的 app/ 和 scripts/ 代码，
+# 供 fetch-summary 和 daily-archive workflows 使用。
+on:
+  push:
+    branches: [main]
+    paths:
+      - "app/**"
+      - "scripts/**"
+      - "requirements.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-code
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main (source code)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Sync code files to data branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Fetch data branch
+          git fetch origin data --depth=1
+
+          # Create a worktree for data branch
+          git worktree add /tmp/data-wt origin/data
+
+          # Copy code files from main to data worktree
+          cp -r app/ /tmp/data-wt/app/
+          cp -r scripts/ /tmp/data-wt/scripts/
+          cp requirements.txt /tmp/data-wt/requirements.txt
+
+          # Commit and push changes to data branch
+          cd /tmp/data-wt
+          git add app/ scripts/ requirements.txt
+          if git diff --cached --quiet; then
+            echo "代码无变化，跳过同步。"
+            exit 0
+          fi
+          git commit -m "chore(sync): 从 main 同步代码更新"
+          git push origin HEAD:data

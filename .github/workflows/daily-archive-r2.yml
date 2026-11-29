@@ -1,0 +1,60 @@
+name: Daily archive snapshots to R2
+
+# 每天北京时间 00:30（UTC 前一天 16:30）执行归档：
+# 将前一天 data/snapshots/ 中的快照打包为 zip 上传到 Cloudflare R2，
+# 然后从 data 分支删除已归档的文件。
+on:
+  schedule:
+    - cron: "30 16 * * *"
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: "归档日期 (YYYY-MM-DD)，留空则归档前一天"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-archive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Shanghai
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+    steps:
+      - name: Checkout data branch (has code + snapshot files)
+        uses: actions/checkout@v4
+        with:
+          ref: data
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install boto3
+
+      - name: Run daily archive
+        run: python scripts/daily_archive.py "${{ github.event.inputs.target_date }}"
+
+      - name: Commit deletions to data branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/snapshots/ data/archive_log.json
+          if git diff --cached --quiet; then
+            echo "无需清理（未找到可归档文件或归档脚本跳过了删除）。"
+            exit 0
+          fi
+          git commit -m "chore(archive): 归档快照到 R2 并清理 data 分支"
+          git push origin data

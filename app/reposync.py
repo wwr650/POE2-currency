@@ -1,23 +1,24 @@
-"""仓库数据同步：本地服务的唯一数据来源——消费 GitHub Actions 定时抓取的数据。
+"""仓库数据同步：从 GitHub data 分支拉取当天快照（历史数据由 R2 归档提供）。
 
 GitHub Actions（``.github/workflows/fetch-summary.yml``）每小时抓取一次
 poecurrency.top，并把最新 ``summary.json`` 与逐小时历史 ``data/snapshots/``
-提交回仓库。本地不再直接抓取 API，统一从仓库取数，分两条链路：
+提交到 **data 分支**（非 main）。每天凌晨归档后删除已归档文件。
 
-* **一次性回填**（``backfill_from_local``）：把仓库已 clone 到本地的
-  ``data/snapshots/*.json`` 历史快照按时间去重后全部写入 SQLite，
-  无需网络，一次即可补齐趋势图历史（由 ``scripts/backfill_snapshots.py`` 触发）。
-* **持续同步**（``sync_once``）：启动/定时/手动时执行——
-    - 通过 GitHub Contents API 列出仓库 ``data/snapshots/``，仅下载并入库
-      本地库缺失的快照（Action 每次抓取成功后都会新增一份，自动被拉取入库）；
-    - 再兜底拉取根 ``summary.json`` 最新一份（列出目录失败时仍能拿到最新）。
+本地取数链路：
 
-启动（``start.bat`` / ``python run.py``）走 ``startup_sync``：本地回填 + 最多补拉
-最近 ``POE2_REPO_SYNC_STARTUP_HISTORY`` 份缺失快照，避免首屏大量下载。
+* **R2 历史同步**（``app.r2sync.sync_from_r2``）：从 R2 下载日级 zip 归档，
+  解压到 ``data/snapshots/``，由 ``backfill_from_local()`` 入库。
+* **当天增量同步**（``sync_once``）：从 data 分支拉取当天最新快照，
+  通过 Contents API 列出 ``data/snapshots/``，仅下载本地缺失的部分。
+* **一次性回填**（``backfill_from_local``）：把 ``data/snapshots/*.json``
+  （含 R2 解压的）按时间去重后全部写入 SQLite，无需网络。
+
+启动（``start.bat`` / ``python run.py``）走 ``startup_sync``：本地回填 + 补拉
+data 分支上当天的缺失快照。
 
 配置（环境变量）：
     POE2_REPO_URL / POE2_REPO_SLUG   仓库地址，缺省自动从 ``git remote origin`` 识别
-    POE2_REPO_BRANCH                 分支名（默认 main）
+    POE2_REPO_BRANCH                 数据分支名（默认 data）
     POE2_SYNC_REPO_ON_STARTUP=0      关闭启动同步
     POE2_REPO_SYNC_HISTORY=0         关闭历史目录增量回填（只同步最新一份）
     POE2_REPO_SYNC_STARTUP_HISTORY   启动时最多补拉多少份缺失快照（默认 12，0=不补拉）
@@ -366,13 +367,13 @@ def sync_once_sync(*, history: bool = True) -> dict[str, Any]:
 
 
 async def startup_sync() -> dict[str, Any]:
-    """启动路径：先用本地已 clone 的历史快照快速回填（无网络），
-    再向仓库比对一次并补拉最近缺失的若干份快照 + 兜底同步最新一份。
+    """启动路径：
 
-    启动时必须做一次历史比对：根目录 ``summary.json`` 的抓取时间是数据条目里
-    推导出的整点值，很容易判定为「不比本地更新」而整体跳过，导致双击
-    ``start.bat`` 后看起来完全没有拉取仓库数据。快照文件名时间戳是精确到秒的，
-    以它为准增量补拉才能可靠拿到 Actions 新提交的那一份。
+    1. 先用本地已有的历史快照（含 R2 解压的）回填 SQLite（无网络，秒级）；
+    2. 再与 data 分支比对，补拉当天缺失快照 + 兜底同步最新一份。
+
+    注意：R2 历史同步在 ``scheduler.start_async()`` 中先于此函数执行，
+    解压的文件已由步骤 1 的本地回填处理。
     """
     backfill_from_local()
     return await sync_once(history=True, history_limit=config.REPO_SYNC_STARTUP_HISTORY)

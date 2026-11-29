@@ -1,7 +1,13 @@
-"""APScheduler 封装：每小时同步一次 GitHub 仓库（Actions）抓取的数据，启动时同步一次。
+"""APScheduler 封装：每小时同步一次 GitHub data 分支（Actions）抓取的数据，启动时同步一次。
+
+启动流程：
+    1. seed_baseline() — 导入既有 summary.json
+    2. r2sync.sync_from_r2() — 从 R2 拉取历史日级归档
+    3. reposync.startup_sync() — 从 data 分支补拉当天最新快照
+    4. 启动定时调度器（每小时从 data 分支同步）
 
 本地直接抓取已移除：数据统一来自 ``.github/workflows/fetch-summary.yml``
-定时抓取并提交回仓库的快照，本模块只负责把那份数据拉进本地库。
+定时抓取并提交到 data 分支的快照，历史数据通过 R2 归档提供。
 """
 from __future__ import annotations
 
@@ -11,7 +17,7 @@ import logging
 from apscheduler.schedulers.background import BackgroundScheduler
 from apscheduler.triggers.interval import IntervalTrigger
 
-from . import config, reposync, storage
+from . import config, r2sync, reposync, storage
 
 log = logging.getLogger(__name__)
 
@@ -68,19 +74,38 @@ def _log_repo_sync(result: dict) -> None:
 
 
 async def sync_repo_updates() -> dict:
-    """启动时拉取 GitHub 仓库（Actions）更新的数据，失败不阻止服务。
+    """启动时拉取更新数据，失败不阻止服务。
 
-    走启动专用链路：先用本地已 clone 的历史快照回填数据库（无网络、秒级），
-    再与仓库比对一次，补拉最近缺失的若干份快照并兜底同步最新一份
-    （上限由 ``POE2_REPO_SYNC_STARTUP_HISTORY`` 控制，剩余历史交给定时/手动任务）。
+    流程：
+    1. 从 R2 同步历史归档
+    2. 从 data 分支补拉当天缺失快照
     """
     if not config.SYNC_REPO_ON_STARTUP:
         return {"ok": True, "skipped": True, "reason": "已禁用（POE2_SYNC_REPO_ON_STARTUP=0）"}
+
+    # Step 1: R2 历史归档同步
+    r2_result: dict = {"ok": True, "skipped": True, "reason": "R2 未配置"}
+    if config.R2_ENABLED:
+        try:
+            r2_result = r2sync.sync_from_r2()
+            if r2_result.get("synced"):
+                log.info("R2 历史同步：新增 %s 个归档，入库 %s 份",
+                         r2_result["synced"], r2_result.get("ingested", 0))
+        except Exception as exc:  # noqa: BLE001
+            log.warning("R2 历史同步异常（不阻止启动）：%s", exc)
+            r2_result = {"ok": False, "error": str(exc)}
+
+    # Step 2: GitHub data 分支当天同步
+    repo_result: dict = {"ok": True, "skipped": True, "reason": "跳过仓库同步"}
     try:
-        return await reposync.startup_sync()
+        repo_result = await reposync.startup_sync()
     except Exception as exc:  # noqa: BLE001
         log.warning("仓库数据同步异常：%s", exc)
-        return {"ok": False, "skipped": True, "reason": str(exc)}
+        repo_result = {"ok": False, "skipped": True, "reason": str(exc)}
+
+    # 合并结果
+    repo_result["r2_sync"] = r2_result
+    return repo_result
 
 
 async def start_async() -> BackgroundScheduler:
