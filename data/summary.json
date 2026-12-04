@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T16:30:32+08:00",
+  "fetched_at": "2026-12-04T17:30:34+08:00",
   "source": "github-actions",
   "item_count": 559,
   "error_count": 160,
@@ -718,7 +718,7 @@
           "buy_avg_24h": 0.0,
           "sell_avg_24h": 0.0,
           "error": 1,
-          "error_info": "价格出现剧烈波动, 可能为OCR识别故障",
+          "error_info": "数据已过时超过24h",
           "anomaly_count": 0,
           "category_label": "通货仓库"
         },
