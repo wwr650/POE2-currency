@@ -12728,11 +12728,11 @@
         "buy_avg": 0,
         "sell_avg": 0,
         "buy_avg_yesterday": 1.2650000000000001,
-        "sell_avg_yesterday": 0.05,
+        "sell_avg_yesterday": 0.052500000000000005,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 0.33,
-        "latest_sell1": 0.05,
+        "latest_sell1": 0.055,
         "latest_datetime": "2026-12-05 23:00:00",
         "prev_buy1": 2.2,
         "prev_buy1_datetime": "2026-12-05 22:00:00",
@@ -12743,7 +12743,7 @@
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
         "buy_avg_24h": 1.2650000000000001,
-        "sell_avg_24h": 0.05
+        "sell_avg_24h": 0.052500000000000005
       },
       {
         "item_name": "增援预兆",
