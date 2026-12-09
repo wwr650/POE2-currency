@@ -2366,14 +2366,14 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/QuestItems/PinnacleKey2.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 7,
+        "buy_avg_yesterday": 7.291666666666667,
         "sell_avg_yesterday": 6.166666666666667,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
-        "latest_buy1": 7,
+        "latest_buy1": 7.125,
         "latest_sell1": 6.5,
         "latest_datetime": "2026-12-09 16:00:00",
-        "prev_buy1": 7,
+        "prev_buy1": 7.25,
         "prev_buy1_datetime": "2026-12-09 15:00:00",
         "error": false,
         "error_info": "",
@@ -2381,7 +2381,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 7,
+        "buy_avg_24h": 7.291666666666667,
         "sell_avg_24h": 6.166666666666667
       },
       {
@@ -10774,7 +10774,7 @@
         "buy_avg": 0,
         "sell_avg": 0,
         "buy_avg_yesterday": 120.33333333333333,
-        "sell_avg_yesterday": 126.5,
+        "sell_avg_yesterday": 122.5,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
         "latest_buy1": 107,
@@ -10789,7 +10789,7 @@
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
         "buy_avg_24h": 120.33333333333333,
-        "sell_avg_24h": 126.5
+        "sell_avg_24h": 122.5
       },
       {
         "item_name": "拉莎的突袭",
@@ -13159,11 +13159,11 @@
         "item_icon": "https://cdn.poe2db.tw/image/Art/2DItems/Currency/Omens/OmenOnAbyssRerollOptions.webp",
         "buy_avg": 0,
         "sell_avg": 0,
-        "buy_avg_yesterday": 35,
+        "buy_avg_yesterday": 42.5,
         "sell_avg_yesterday": 57,
         "buy_avg_ratio": null,
         "sell_avg_ratio": null,
-        "latest_buy1": 35,
+        "latest_buy1": 42.5,
         "latest_sell1": 57,
         "latest_datetime": "2026-12-09 15:00:00",
         "prev_buy1": 0,
@@ -13174,7 +13174,7 @@
         "anomaly_count": 0,
         "buy_avg_12h": 0,
         "sell_avg_12h": 0,
-        "buy_avg_24h": 35,
+        "buy_avg_24h": 42.5,
         "sell_avg_24h": 57
       },
       {
