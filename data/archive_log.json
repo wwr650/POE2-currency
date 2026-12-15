@@ -94,5 +94,13 @@
     "files_found": 10,
     "files_deleted": 10,
     "at": "2026-12-12T16:21:39+08:00"
+  },
+  {
+    "action": "daily_archive",
+    "date": "2026-12-14",
+    "key": "archives/2026/12/poe2_2026-12-14.zip",
+    "files_found": 8,
+    "files_deleted": 8,
+    "at": "2026-12-15T20:55:51+08:00"
   }
 ]
