@@ -230,5 +230,13 @@
     "files_found": 27,
     "files_deleted": 27,
     "at": "2026-12-31T06:19:28+08:00"
+  },
+  {
+    "action": "daily_archive",
+    "date": "2026-12-31",
+    "key": "archives/2026/12/poe2_2026-12-31.zip",
+    "files_found": 28,
+    "files_deleted": 28,
+    "at": "2027-01-01T06:03:00+08:00"
   }
 ]
