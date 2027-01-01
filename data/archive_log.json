@@ -1,14 +1,6 @@
 [
   {
     "action": "daily_archive",
-    "date": "2026-11-29",
-    "key": "archives/2026/11/poe2_2026-11-29.zip",
-    "files_found": 26,
-    "files_deleted": 26,
-    "at": "2026-11-30T06:47:19+08:00"
-  },
-  {
-    "action": "daily_archive",
     "date": "2026-11-30",
     "key": "archives/2026/11/poe2_2026-11-30.zip",
     "files_found": 27,
@@ -238,5 +230,13 @@
     "files_found": 28,
     "files_deleted": 28,
     "at": "2027-01-01T06:03:00+08:00"
+  },
+  {
+    "action": "daily_archive",
+    "date": "2027-01-01",
+    "key": "archives/2027/01/poe2_2027-01-01.zip",
+    "files_found": 27,
+    "files_deleted": 27,
+    "at": "2027-01-02T06:24:14+08:00"
   }
 ]
